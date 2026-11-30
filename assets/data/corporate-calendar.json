@@ -1,7 +1,14 @@
 {
-  "updated": "2026-11-30T01:47:00.924Z",
+  "updated": "2026-11-30T02:02:08.539Z",
   "source": "Yahoo Finance (riwayat dividen) + agenda makro rutin",
   "events": [
+    {
+      "ticker": "BBCA",
+      "action": "Ex-Date dividen Rp35/saham",
+      "kind": "dividen",
+      "date": "2026-11-30",
+      "dateLabel": "Ex-Date"
+    },
     {
       "ticker": "BPS",
       "action": "Rilis inflasi bulanan (IHK)",
