@@ -15,7 +15,7 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-11-30T21:03:45.695Z",
+  "builtAt": "2026-11-30T22:03:40.369Z",
   "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
@@ -211,7 +211,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 12.6,
+   "cagr": 12.7,
    "aum": "$510 B",
    "expense": 0.09,
    "risk": "Moderat-Tinggi",
@@ -249,7 +249,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 10.1,
+   "cagr": 10.2,
    "aum": "$32 B",
    "expense": 0.16,
    "risk": "Moderat",
@@ -875,7 +875,7 @@
    "country": "Peru",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 9,
+   "cagr": 8.9,
    "aum": "$110 M",
    "expense": 0.58,
    "risk": "Tinggi",
@@ -1993,7 +1993,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.6,
+   "cagr": 8.5,
    "aum": "$2.1 B",
    "expense": 0.75,
    "risk": "Sangat Tinggi",
@@ -2334,7 +2334,7 @@
    "desc": "Saham Denmark, didominasi farmasi.",
    "status": "etf-as",
    "cagrBasis": "stooq",
-   "dataAsOf": "2026-11-30",
+   "dataAsOf": "2026-11-27",
    "stooq": "eden.us",
    "cagrYears": 10.1
   },
@@ -2364,7 +2364,7 @@
    "country": "Ireland",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8,
+   "cagr": 8.1,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -2421,7 +2421,7 @@
    "country": "Kuwait",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 5.3,
+   "cagr": 5.5,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -2440,7 +2440,7 @@
    "country": "Indonesia",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": -7.4,
+   "cagr": -7.3,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -2516,7 +2516,7 @@
    "country": "Africa",
    "tier": "Frontier",
    "assetClass": "ETF",
-   "cagr": 2.2,
+   "cagr": 2.3,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3523,7 +3523,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 6.1,
+   "cagr": 6.2,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3656,7 +3656,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 7.7,
+   "cagr": 7.8,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3713,7 +3713,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9,
+   "cagr": 9.1,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3922,7 +3922,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9.3,
+   "cagr": 9.2,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -3941,7 +3941,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8,
+   "cagr": 7.9,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -6446,7 +6446,7 @@
    "ticker": "SPY",
    "name": "SPDR S&P 500 ETF",
    "focus": "Saham AS — Large Cap",
-   "cagr10y": 12.6,
+   "cagr10y": 12.7,
    "basis": "pasar",
    "stooq": "spy.us",
    "yearly": [
@@ -6488,7 +6488,7 @@
     },
     {
      "year": 2026,
-     "return": 7.3
+     "return": 7.5
     }
    ]
   },
@@ -6540,7 +6540,7 @@
     },
     {
      "year": 2026,
-     "return": 7.6
+     "return": 7.7
     }
    ]
   },
@@ -6696,7 +6696,7 @@
     },
     {
      "year": 2026,
-     "return": 29.1
+     "return": 29.2
     }
    ]
   },
@@ -6748,7 +6748,7 @@
     },
     {
      "year": 2026,
-     "return": 35.4
+     "return": 35.3
     }
    ]
   },
@@ -6904,7 +6904,7 @@
     },
     {
      "year": 2026,
-     "return": 7.4
+     "return": 7.5
     }
    ]
   },
@@ -7122,7 +7122,7 @@
    "ticker": "EIDO",
    "name": "iShares MSCI Indonesia ETF",
    "focus": "Saham Indonesia (NYSE)",
-   "cagr10y": -7.4,
+   "cagr10y": -7.3,
    "basis": "pasar",
    "stooq": "eido.us",
    "yearly": [
@@ -7164,7 +7164,7 @@
     },
     {
      "year": 2026,
-     "return": -42.2
+     "return": -42
     }
    ]
   },
