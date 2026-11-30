@@ -15,7 +15,7 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-11-30T18:03:21.835Z",
+  "builtAt": "2026-11-30T19:03:43.941Z",
   "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
@@ -268,7 +268,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 7.6,
+   "cagr": 7.5,
    "aum": "$65 B",
    "expense": 0.19,
    "risk": "Tinggi",
@@ -401,7 +401,7 @@
    "country": "UK",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 4.5,
+   "cagr": 4.4,
    "aum": "$3.2 B",
    "expense": 0.5,
    "risk": "Moderat",
@@ -515,7 +515,7 @@
    "country": "Sweden",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 6.3,
+   "cagr": 6.4,
    "aum": "$420 M",
    "expense": 0.5,
    "risk": "Moderat",
@@ -591,7 +591,7 @@
    "country": "New Zealand",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 0.4,
+   "cagr": 0.5,
    "aum": "$110 M",
    "expense": 0.5,
    "risk": "Moderat",
@@ -743,7 +743,7 @@
    "country": "Korea",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 10.5,
+   "cagr": 10.4,
    "aum": "$3.8 B",
    "expense": 0.59,
    "risk": "Tinggi",
@@ -1334,7 +1334,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 13.4,
+   "cagr": 13.3,
    "aum": "$6.5 B",
    "expense": 0.75,
    "risk": "Ekstrem",
@@ -1447,7 +1447,7 @@
    "ticker": "VWO",
    "country": "Global",
    "assetClass": "ETF",
-   "cagr": 4.3,
+   "cagr": 4.2,
    "aum": "$75 B",
    "expense": 0.08,
    "risk": "Tinggi",
@@ -1898,7 +1898,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 10.3,
+   "cagr": 10.2,
    "aum": "$18 B",
    "expense": 0.09,
    "risk": "Moderat",
@@ -1917,7 +1917,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 6.3,
+   "cagr": 6.4,
    "aum": "$16 B",
    "expense": 0.09,
    "risk": "Rendah",
@@ -2031,7 +2031,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 15.4,
+   "cagr": 15.3,
    "aum": "$650 M",
    "expense": 0.47,
    "risk": "Tinggi",
@@ -2554,7 +2554,7 @@
    "country": "Asia",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 6.1,
+   "cagr": 6,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -2687,7 +2687,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.5,
+   "cagr": 8.4,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3143,7 +3143,7 @@
    "country": "Developed Markets",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 10.6,
+   "cagr": 10.5,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3219,7 +3219,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 6,
+   "cagr": 5.9,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3314,7 +3314,7 @@
    "country": "Emerging Markets",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 3.5,
+   "cagr": 3.4,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -3352,7 +3352,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 21.5,
+   "cagr": 21.4,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3580,7 +3580,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 26.3,
+   "cagr": 26.2,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3694,7 +3694,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 2.1,
+   "cagr": 2,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -3751,7 +3751,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 11.3,
+   "cagr": 11.2,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3827,7 +3827,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 15.6,
+   "cagr": 15.5,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3846,7 +3846,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 17.6,
+   "cagr": 17.5,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3903,7 +3903,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 18.2,
+   "cagr": 18.1,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -3960,7 +3960,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": -1.2,
+   "cagr": -1.1,
    "aum": null,
    "expense": null,
    "risk": "Rendah",
@@ -4112,7 +4112,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": -2.1,
+   "cagr": -2,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -4131,7 +4131,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": -1.4,
+   "cagr": -1.3,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -4226,7 +4226,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": -1.2,
+   "cagr": -1.1,
    "aum": null,
    "expense": null,
    "risk": "Rendah",
@@ -4283,7 +4283,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": -6.3,
+   "cagr": -6.2,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -4321,7 +4321,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": -1.6,
+   "cagr": -1.5,
    "aum": null,
    "expense": null,
    "risk": "Rendah",
@@ -4378,7 +4378,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9.5,
+   "cagr": 9.4,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -4416,7 +4416,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 13.7,
+   "cagr": 13.6,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -4473,7 +4473,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 6.8,
+   "cagr": 6.9,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -4492,7 +4492,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 4.7,
+   "cagr": 4.6,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -4511,7 +4511,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": -23.1,
+   "cagr": -23.2,
    "aum": null,
    "expense": null,
    "risk": "Ekstrem",
@@ -6384,7 +6384,7 @@
     },
     {
      "year": 2026,
-     "return": 25.9
+     "return": 25.2
     }
    ]
   },
@@ -6436,7 +6436,7 @@
     },
     {
      "year": 2026,
-     "return": 7.5
+     "return": 7.3
     }
    ]
   },
@@ -6488,7 +6488,7 @@
     },
     {
      "year": 2026,
-     "return": 7.7
+     "return": 7.5
     }
    ]
   },
@@ -6540,7 +6540,7 @@
     },
     {
      "year": 2026,
-     "return": 8
+     "return": 7.8
     }
    ]
   },
@@ -6592,7 +6592,7 @@
     },
     {
      "year": 2026,
-     "return": -15.9
+     "return": -16
     }
    ]
   },
@@ -6644,7 +6644,7 @@
     },
     {
      "year": 2026,
-     "return": 7.3
+     "return": 7.1
     }
    ]
   },
@@ -6696,7 +6696,7 @@
     },
     {
      "year": 2026,
-     "return": 29.6
+     "return": 29.5
     }
    ]
   },
@@ -6800,7 +6800,7 @@
     },
     {
      "year": 2026,
-     "return": 9.4
+     "return": 9.2
     }
    ]
   },
@@ -6810,7 +6810,7 @@
    "ticker": "VWO",
    "name": "Vanguard FTSE Emerging Markets",
    "focus": "Saham Emerging (FTSE)",
-   "cagr10y": 4.3,
+   "cagr10y": 4.2,
    "basis": "pasar",
    "stooq": "vwo.us",
    "yearly": [
@@ -6852,7 +6852,7 @@
     },
     {
      "year": 2026,
-     "return": 2.6
+     "return": 2.4
     }
    ]
   },
@@ -6904,7 +6904,7 @@
     },
     {
      "year": 2026,
-     "return": 8.9
+     "return": 8.7
     }
    ]
   },
@@ -6966,7 +6966,7 @@
    "ticker": "LQD",
    "name": "iShares Investment Grade Corporate",
    "focus": "Obligasi Korporat IG AS",
-   "cagr10y": -1.2,
+   "cagr10y": -1.1,
    "basis": "pasar",
    "stooq": "lqd.us",
    "yearly": [
@@ -7008,7 +7008,7 @@
     },
     {
      "year": 2026,
-     "return": -5.7
+     "return": -5.6
     }
    ]
   },
@@ -7060,7 +7060,7 @@
     },
     {
      "year": 2026,
-     "return": -3.7
+     "return": -3.6
     }
    ]
   },
@@ -7112,7 +7112,7 @@
     },
     {
      "year": 2026,
-     "return": -6.7
+     "return": -6.4
     }
    ]
   },
