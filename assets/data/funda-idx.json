@@ -2,7 +2,7 @@
   "meta": {
     "source": "Yahoo Finance — tahunan + kuartal 2026 terbaru + metrik turunan",
     "unit": "triliun IDR (kolom terakhir = kuartal 2026 terbaru; ROE/ROA kuartal annualized)",
-    "built": "2026-11-29T07:10:13.315Z"
+    "built": "2026-12-01T00:13:30.820Z"
   },
   "tickers": {
     "BBCA": {
@@ -94,11 +94,11 @@
         2.3,
         2.9,
         3.8,
-        6.3
+        7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance + referensi historis (2020–2026)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         34.3,
         35.7,
@@ -227,11 +227,11 @@
         5,
         11.1,
         9.4,
-        11.2
+        11.3
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance + referensi historis (2020–2026)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         15.9,
         22.4,
@@ -360,11 +360,11 @@
         4.4,
         6.2,
         9.1,
-        13.5
+        13.1
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance + referensi historis (2020–2026)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         16,
         23.4,
@@ -493,11 +493,11 @@
         4.2,
         6.6,
         6.1,
-        10.9
+        10.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance + referensi historis (2020–2026)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         15.2,
         17.3,
@@ -630,7 +630,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance + referensi historis (2020–2026)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         9.2,
         8.7,
@@ -763,7 +763,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance + referensi historis (2020–2026)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         7.8,
         7.7,
@@ -807,9 +807,9 @@
       "rev": [
         38.5,
         59.5,
-        148.2,
-        39.2,
-        38.1,
+        148.1,
+        39.1,
+        38,
         34.2,
         16.5
       ],
@@ -818,14 +818,14 @@
         0,
         -63.1,
         -23.2,
-        -22,
+        -21.9,
         -22.7,
         -10
       ],
       "net": [
         2.1,
         14.5,
-        45.6,
+        45.5,
         30,
         25.2,
         8.2,
@@ -834,18 +834,18 @@
       "asset": [
         95.2,
         110.5,
-        197.2,
-        191.5,
-        122.6,
-        124.8,
-        149.8
+        197.1,
+        191.4,
+        122.5,
+        124.7,
+        149.7
       ],
       "eq": [
         55.2,
         65.1,
         110.1,
-        123.9,
-        90.2,
+        123.8,
+        90.1,
         82.1,
         92
       ],
@@ -892,17 +892,17 @@
         29.1,
         68.9,
         17.2,
-        10.8
+        10.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance + referensi historis (2020–2026)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         5.5,
         24.4,
-        30.8,
-        76.5,
-        66.1,
+        30.7,
+        76.7,
+        66.3,
         24,
         23
       ],
@@ -910,17 +910,17 @@
         null,
         null,
         57.4,
-        40.8,
-        42.3,
+        40.7,
+        42.4,
         33.6,
         39.4
       ],
       "roe": [
         3.8,
         22.3,
-        41.4,
+        41.3,
         24.2,
-        27.9,
+        28,
         10,
         16.5
       ],
@@ -931,7 +931,7 @@
         15.7,
         20.6,
         6.6,
-        10.1
+        10.2
       ],
       "zscore": 1.89,
       "mos": 13.7
@@ -971,15 +971,15 @@
         64.2,
         69.3,
         70.8,
-        75.2
+        75.1
       ],
       "eq": [
         15.2,
         18.5,
         3.5,
         8.1,
-        9.5,
-        11.7,
+        9.4,
+        11.6,
         13.8
       ],
       "interest": [
@@ -1029,7 +1029,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance + referensi historis (2020–2026)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         18.5,
         20.8,
@@ -1053,8 +1053,8 @@
         8.1,
         48.6,
         24.7,
-        23.2,
-        20.5,
+        23.4,
+        20.7,
         23.2
       ],
       "roa": [
@@ -1073,9 +1073,9 @@
       "rev": [
         8.5,
         12.4,
-        51.8,
+        51.7,
         37.1,
-        48.7,
+        48.6,
         33.8,
         21.8
       ],
@@ -1093,26 +1093,26 @@
         2.8,
         19.9,
         4.6,
-        11.7,
+        11.6,
         4.6,
         6.8
       ],
       "asset": [
         45.2,
         55.1,
-        118.9,
-        166.5,
-        203.4,
-        253.8,
-        256.9
+        118.8,
+        166.4,
+        203.3,
+        253.6,
+        256.7
       ],
       "eq": [
         25.2,
         32.1,
-        64.6,
+        64.5,
         83.2,
-        94.4,
-        97.7,
+        94.3,
+        97.6,
         113.2
       ],
       "interest": [
@@ -1162,40 +1162,40 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance + referensi historis (2020–2026)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         17.6,
         22.6,
-        38.4,
+        38.5,
         12.4,
-        24,
+        23.9,
         13.6,
         31.2
       ],
       "grossMargin": [
         null,
         null,
-        57.9,
+        57.8,
         44.2,
-        50.5,
+        50.4,
         45.3,
         58.3
       ],
       "roe": [
         6,
         8.7,
-        30.8,
+        30.9,
         5.5,
-        12.4,
+        12.3,
         4.7,
         24
       ],
       "roa": [
         3.3,
         5.1,
-        16.7,
+        16.8,
         2.8,
-        5.8,
+        5.7,
         1.8,
         10.6
       ],
@@ -1291,11 +1291,11 @@
         5.7,
         4,
         4.2,
-        6
+        6.1
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -1428,7 +1428,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -1561,7 +1561,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -1694,7 +1694,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -1823,11 +1823,11 @@
         0,
         0,
         0.4,
-        1.8
+        1.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -1960,7 +1960,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -2089,11 +2089,11 @@
         3.8,
         6.1,
         6.8,
-        19.6
+        19.4
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -2226,7 +2226,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -2355,11 +2355,11 @@
         0,
         5.8,
         4.4,
-        10.3
+        10.2
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -2492,7 +2492,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -2625,7 +2625,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -2754,11 +2754,11 @@
         0,
         0,
         0.7,
-        2.1
+        2.2
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -2887,11 +2887,11 @@
         3.7,
         6.4,
         8.6,
-        9.7
+        9.5
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -3024,7 +3024,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -3157,7 +3157,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -3290,7 +3290,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -3423,7 +3423,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -3552,11 +3552,11 @@
         5,
         5.8,
         9.6,
-        8.8
+        8.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -3689,7 +3689,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -3822,7 +3822,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -3955,7 +3955,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -4088,7 +4088,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -4221,7 +4221,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -4354,7 +4354,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -4487,7 +4487,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -4620,7 +4620,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -4753,7 +4753,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -4886,7 +4886,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -5019,7 +5019,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -5152,7 +5152,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -5285,7 +5285,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -5414,11 +5414,11 @@
         20.4,
         0,
         15.4,
-        14.9
+        15
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -5551,7 +5551,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -5680,11 +5680,11 @@
         1.3,
         2.1,
         2.9,
-        7.6
+        7.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -5817,7 +5817,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -5950,7 +5950,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -6083,7 +6083,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -6216,7 +6216,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -6345,11 +6345,11 @@
         13.5,
         0,
         22.5,
-        27.4
+        27.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -6482,7 +6482,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -6611,11 +6611,11 @@
         1.5,
         4,
         4.1,
-        7.4
+        7.5
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -6744,11 +6744,11 @@
         5.4,
         2.3,
         1.6,
-        3.5
+        3.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -6881,7 +6881,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -7014,7 +7014,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -7147,7 +7147,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -7280,7 +7280,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -7409,11 +7409,11 @@
         4.5,
         4.2,
         4.7,
-        4.9
+        4.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -7546,7 +7546,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -7675,11 +7675,11 @@
         2.1,
         2.2,
         6.5,
-        9.2
+        8.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -7812,7 +7812,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         -6.3,
@@ -7941,11 +7941,11 @@
         0,
         4.5,
         4.8,
-        6.8
+        6.9
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -8078,7 +8078,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -8211,7 +8211,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -8344,7 +8344,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -8477,7 +8477,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -8610,7 +8610,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -8743,7 +8743,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -8876,7 +8876,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -9009,7 +9009,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -9142,7 +9142,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -9275,7 +9275,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -9404,11 +9404,11 @@
         1.6,
         0.9,
         4.6,
-        6
+        6.2
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -9541,7 +9541,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -9674,7 +9674,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -9807,7 +9807,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -9940,7 +9940,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -10073,7 +10073,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -10206,7 +10206,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -10339,7 +10339,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -10468,11 +10468,11 @@
         26.3,
         14.2,
         17.6,
-        15.2
+        15.1
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -10605,7 +10605,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -10734,11 +10734,11 @@
         6,
         4,
         5.4,
-        5.3
+        5.5
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -10871,7 +10871,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -11004,7 +11004,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -11137,7 +11137,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -11406,7 +11406,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -11539,7 +11539,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -11672,7 +11672,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -11801,11 +11801,11 @@
         12.9,
         11.7,
         12.4,
-        15.9
+        16
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -11938,7 +11938,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -12159,7 +12159,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -12288,11 +12288,11 @@
         2.2,
         3.5,
         2.7,
-        5.9
+        5.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -12425,7 +12425,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -12558,7 +12558,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -12686,12 +12686,12 @@
         6.5,
         0,
         0,
-        1.5,
-        1.5
+        1.4,
+        1.4
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -12824,7 +12824,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -12953,11 +12953,11 @@
         0.6,
         0.7,
         0.4,
-        0.7
+        0.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -13090,7 +13090,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -13223,7 +13223,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -13356,7 +13356,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -13489,7 +13489,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -13618,11 +13618,11 @@
         44.8,
         14.5,
         14.4,
-        3.8
+        3.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -13755,7 +13755,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -13884,11 +13884,11 @@
         1.4,
         2.3,
         3.8,
-        4.2
+        3.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -14017,11 +14017,11 @@
         9.3,
         9,
         10.1,
-        19.9
+        19.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -14154,7 +14154,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -14283,11 +14283,11 @@
         3.8,
         6,
         8,
-        15.1
+        14.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -14420,7 +14420,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -14549,11 +14549,11 @@
         4,
         2.6,
         3.5,
-        4.6
+        4.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -14686,7 +14686,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -14815,11 +14815,11 @@
         9.3,
         5.5,
         0.6,
-        12.2
+        12.5
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -14952,7 +14952,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -15085,7 +15085,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -15218,7 +15218,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -15484,7 +15484,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -15617,7 +15617,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -15750,7 +15750,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -15879,11 +15879,11 @@
         7,
         21.8,
         11,
-        12.8
+        13.2
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -16016,7 +16016,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -16145,11 +16145,11 @@
         6.5,
         0,
         2,
-        2.9
+        2.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -16278,11 +16278,11 @@
         2.4,
         2.8,
         3.9,
-        3.7
+        3.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -16415,7 +16415,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -16548,7 +16548,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -16681,7 +16681,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -16810,11 +16810,11 @@
         30.4,
         8.4,
         7,
-        6.4
+        6.5
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -16947,7 +16947,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -17080,7 +17080,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -17213,7 +17213,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -17342,11 +17342,11 @@
         4.7,
         5.8,
         7,
-        4.6
+        4.5
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -17390,8 +17390,8 @@
       "rev": [
         0,
         0,
-        141.4,
-        108.3,
+        141.3,
+        108.2,
         97.3,
         89.8,
         25.8
@@ -17399,17 +17399,17 @@
       "cogs": [
         0,
         0,
-        -69.2,
-        -76.7,
+        -69.1,
+        -76.6,
         -70.4,
-        -66.8,
+        -66.7,
         -18.2
       ],
       "net": [
         0,
         0,
         43,
-        20.9,
+        20.8,
         22.1,
         13.9,
         3.8
@@ -17417,18 +17417,18 @@
       "asset": [
         0,
         0,
-        145.8,
-        129.2,
-        109.6,
-        104.5,
-        121.5
+        145.7,
+        129.1,
+        109.5,
+        104.4,
+        121.4
       ],
       "eq": [
         0,
         0,
-        75.4,
+        75.3,
         79.9,
-        54.9,
+        54.8,
         60.9,
         69.5
       ],
@@ -17453,7 +17453,7 @@
       "fcf": [
         0,
         0,
-        55.3,
+        55.2,
         5.9,
         15.1,
         9.8,
@@ -17479,12 +17479,12 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
         30.4,
-        19.3,
+        19.2,
         22.7,
         15.5,
         14.7
@@ -17495,14 +17495,14 @@
         51.1,
         29.2,
         27.6,
-        25.6,
+        25.7,
         29.5
       ],
       "roe": [
         null,
         null,
-        57,
-        26.2,
+        57.1,
+        26,
         40.3,
         22.8,
         21.9
@@ -17511,7 +17511,7 @@
         null,
         null,
         29.5,
-        16.2,
+        16.1,
         20.2,
         13.3,
         12.5
@@ -17524,8 +17524,8 @@
         0,
         0,
         26.5,
-        27.3,
-        22,
+        27.2,
+        21.9,
         19,
         5.7
       ],
@@ -17608,16 +17608,16 @@
         11.8,
         8.3,
         5.5,
-        3.5
+        3.4
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
         18.5,
-        19.4,
+        19.5,
         11.4,
         6.8,
         21.1
@@ -17626,8 +17626,8 @@
         null,
         null,
         36.2,
-        26.4,
-        10.9,
+        26.1,
+        10.5,
         10,
         19.3
       ],
@@ -17745,7 +17745,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -17818,8 +17818,8 @@
         0,
         23.6,
         31.1,
-        37.9,
-        52.9,
+        37.8,
+        52.8,
         75.9
       ],
       "eq": [
@@ -17874,11 +17874,11 @@
         0,
         0,
         3.1,
-        4.3
+        4.4
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -17911,7 +17911,7 @@
         null,
         25.8,
         26,
-        21.1,
+        21.2,
         9.5,
         13.7
       ],
@@ -18011,7 +18011,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -18082,7 +18082,7 @@
       "asset": [
         0,
         0,
-        19.8,
+        19.7,
         20.1,
         21,
         24,
@@ -18093,7 +18093,7 @@
         0,
         21.2,
         21.6,
-        22,
+        21.9,
         22.9,
         23.2
       ],
@@ -18144,7 +18144,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -18188,19 +18188,19 @@
       "rev": [
         0,
         0,
-        54.2,
+        54.1,
         50.5,
         43.7,
-        139.6,
-        55.1
+        139.5,
+        55
       ],
       "cogs": [
         0,
         0,
         -46.1,
         -40.2,
-        -30.6,
-        -129.5,
+        -30.5,
+        -129.4,
         -51
       ],
       "net": [
@@ -18215,20 +18215,20 @@
       "asset": [
         0,
         0,
-        169.2,
-        185.7,
-        192.6,
-        317.4,
-        358.2
+        169.1,
+        185.6,
+        192.5,
+        317.2,
+        358
       ],
       "eq": [
         0,
         0,
         28.9,
         30.9,
-        31.7,
+        31.6,
         41,
-        45.6
+        45.5
       ],
       "interest": [
         0,
@@ -18253,9 +18253,9 @@
         0,
         -5.7,
         0.3,
-        -11.6,
+        -11.5,
         -11,
-        1.2
+        1.1
       ],
       "ocf": [
         0,
@@ -18277,24 +18277,24 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
         null,
         1,
         2.3,
-        6.4,
+        6.5,
         1.3
       ],
       "grossMargin": [
         null,
         null,
-        14.9,
+        14.8,
         20.4,
-        30,
+        30.2,
         7.2,
-        7.4
+        7.3
       ],
       "roe": [
         null,
@@ -18303,7 +18303,7 @@
         1.6,
         3.2,
         22,
-        6.1
+        6.2
       ],
       "roa": [
         null,
@@ -18352,16 +18352,16 @@
         76.8,
         76.1,
         77.2,
-        84
+        83.9
       ],
       "eq": [
         0,
         0,
         28.9,
         28.2,
-        29.5,
+        29.4,
         29.6,
-        30.4
+        30.3
       ],
       "interest": [
         0,
@@ -18410,7 +18410,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -18454,10 +18454,10 @@
       "rev": [
         0,
         0,
-        86,
+        85.9,
         65.5,
         63.1,
-        62.8,
+        62.7,
         12.7
       ],
       "cogs": [
@@ -18467,7 +18467,7 @@
         -35.1,
         -38.6,
         -42.4,
-        -8.2
+        -8.1
       ],
       "net": [
         0,
@@ -18481,7 +18481,7 @@
       "asset": [
         0,
         0,
-        72.3,
+        72.2,
         62.9,
         64.4,
         61.8,
@@ -18494,7 +18494,7 @@
         34.4,
         40.2,
         47,
-        48.7
+        48.6
       ],
       "interest": [
         0,
@@ -18520,7 +18520,7 @@
         35.3,
         9.4,
         16.1,
-        14.8,
+        14.7,
         3
       ],
       "ocf": [
@@ -18543,7 +18543,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -18559,8 +18559,8 @@
         67.2,
         46.4,
         38.8,
-        32.5,
-        35.4
+        32.4,
+        36.2
       ],
       "roe": [
         null,
@@ -18569,7 +18569,7 @@
         66,
         42,
         29.8,
-        27.1
+        27.2
       ],
       "roa": [
         null,
@@ -18616,9 +18616,9 @@
         0,
         0,
         16.8,
-        19.8,
+        19.7,
         31.8,
-        37.9
+        37.8
       ],
       "eq": [
         0,
@@ -18676,7 +18676,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -18749,7 +18749,7 @@
         0,
         2,
         4.2,
-        32.6,
+        32.5,
         49.2,
         49.4
       ],
@@ -18809,7 +18809,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -18854,10 +18854,10 @@
         0,
         0,
         109,
-        91.7,
-        55.3,
+        91.6,
+        55.2,
         51,
-        19.8
+        19.7
       ],
       "cogs": [
         0,
@@ -18880,18 +18880,18 @@
       "asset": [
         0,
         0,
-        118.9,
-        56,
-        67.7,
-        80.7,
+        118.8,
+        55.9,
+        67.6,
+        80.6,
         111.2
       ],
       "eq": [
         0,
         0,
-        37.9,
+        37.8,
         25.2,
-        29.5,
+        29.4,
         33.3,
         38.2
       ],
@@ -18916,7 +18916,7 @@
       "fcf": [
         0,
         0,
-        34.8,
+        34.7,
         13.3,
         5.3,
         -2.5,
@@ -18942,7 +18942,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -18957,16 +18957,16 @@
         null,
         44.3,
         41.3,
-        40.9,
+        40.8,
         33.7,
-        36.9
+        36.5
       ],
       "roe": [
         null,
         null,
-        28.5,
+        28.6,
         31,
-        19.3,
+        19.4,
         12.6,
         17.8
       ],
@@ -18974,12 +18974,12 @@
         null,
         null,
         9.1,
-        13.9,
+        14,
         8.4,
         5.2,
         6.1
       ],
-      "zscore": 1.44,
+      "zscore": 1.45,
       "mos": 12.3
     },
     "ENRG": {
@@ -18988,7 +18988,7 @@
         0,
         8.3,
         7.7,
-        8.6,
+        8.5,
         9.1,
         2.6
       ],
@@ -19014,10 +19014,10 @@
         0,
         0,
         21.8,
-        25.1,
+        25,
         28.9,
         33.3,
-        36.8
+        36.7
       ],
       "eq": [
         0,
@@ -19075,13 +19075,13 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
         14.5,
         16.9,
-        16.3,
+        16.5,
         18.7,
         19.2
       ],
@@ -19090,7 +19090,7 @@
         null,
         41,
         35.1,
-        32.6,
+        31.8,
         36.3,
         38.5
       ],
@@ -19204,11 +19204,11 @@
         8.5,
         0.6,
         1.7,
-        10
+        10.1
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -19253,15 +19253,15 @@
         0,
         0,
         53.4,
-        53.1,
-        49.6,
+        53,
+        49.5,
         44.1,
         16.7
       ],
       "cogs": [
         0,
         0,
-        -29.5,
+        -29.4,
         -32.2,
         -29.3,
         -30,
@@ -19282,8 +19282,8 @@
         20.7,
         24,
         22.7,
-        22,
-        26.2
+        21.9,
+        26.1
       ],
       "eq": [
         0,
@@ -19291,7 +19291,7 @@
         10.1,
         12,
         11.9,
-        12.9,
+        12.8,
         15.4
       ],
       "interest": [
@@ -19337,26 +19337,26 @@
         18.7,
         12.1,
         7.2,
-        12.3
+        12.4
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
         23.2,
         17.9,
-        17.5,
+        17.6,
         10.7,
         15.6
       ],
       "grossMargin": [
         null,
         null,
-        44.8,
-        39.4,
-        40.9,
+        44.9,
+        39.2,
+        40.8,
         32,
         34.7
       ],
@@ -19366,7 +19366,7 @@
         null,
         79.2,
         73.1,
-        36.4,
+        36.7,
         67.5
       ],
       "roa": [
@@ -19375,11 +19375,11 @@
         null,
         null,
         null,
-        21.4,
+        21.5,
         null
       ],
-      "zscore": 4.08,
-      "mos": 20.2
+      "zscore": 4.09,
+      "mos": 20.3
     },
     "GIAA": {
       "rev": [
@@ -19387,7 +19387,7 @@
         0,
         38.4,
         53.8,
-        62.6,
+        62.5,
         58.9,
         16.7
       ],
@@ -19395,8 +19395,8 @@
         0,
         0,
         -39.7,
-        -42.3,
-        -49.8,
+        -42.2,
+        -49.7,
         -49.4,
         -14.6
       ],
@@ -19412,11 +19412,11 @@
       "asset": [
         0,
         0,
-        114.2,
-        123.1,
-        121.1,
-        135.9,
-        133.2
+        114.1,
+        123,
+        121,
+        135.8,
+        133.1
       ],
       "eq": [
         0,
@@ -19424,7 +19424,7 @@
         -27.4,
         -22.9,
         -24.1,
-        0.2,
+        0.1,
         -4
       ],
       "interest": [
@@ -19474,7 +19474,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -19488,8 +19488,8 @@
         null,
         null,
         -3.4,
-        21.4,
-        20.4,
+        21.6,
+        20.5,
         16.1,
         12.6
       ],
@@ -19545,11 +19545,11 @@
       "asset": [
         0,
         0,
-        48.7,
+        48.6,
         53.6,
-        58.2,
-        61.3,
-        66.8
+        58.1,
+        61.2,
+        66.7
       ],
       "eq": [
         0,
@@ -19557,7 +19557,7 @@
         43,
         46.8,
         49.9,
-        50.9,
+        50.8,
         52.5
       ],
       "interest": [
@@ -19603,11 +19603,11 @@
         2,
         0,
         1,
-        2.2
+        2.1
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -19651,8 +19651,8 @@
       "rev": [
         0,
         0,
-        73.2,
-        63.7,
+        73.1,
+        63.6,
         58.5,
         58,
         16.9
@@ -19678,20 +19678,20 @@
       "asset": [
         0,
         0,
-        176.4,
-        185.3,
-        215.5,
-        225.9,
-        246.6
+        176.2,
+        185.2,
+        215.4,
+        225.8,
+        246.5
       ],
       "eq": [
         0,
         0,
-        102.5,
-        109.8,
-        117.3,
+        102.4,
+        109.7,
+        117.2,
         125.1,
-        133.2
+        133.1
       ],
       "interest": [
         0,
@@ -19740,11 +19740,11 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
-        21.4,
+        21.5,
         11.8,
         13.3,
         14.3,
@@ -19753,8 +19753,8 @@
       "grossMargin": [
         null,
         null,
-        39.8,
-        32.5,
+        39.7,
+        32.4,
         31.8,
         32.2,
         28.4
@@ -19764,7 +19764,7 @@
         null,
         15.3,
         6.8,
-        6.6,
+        6.7,
         6.6,
         4.8
       ],
@@ -19787,7 +19787,7 @@
         41,
         26.5,
         17.5,
-        17.6,
+        17.5,
         6.6
       ],
       "cogs": [
@@ -19797,7 +19797,7 @@
         -24.5,
         -15.5,
         -16.6,
-        -6.1
+        -6
       ],
       "net": [
         0,
@@ -19813,8 +19813,8 @@
         0,
         57.8,
         52.1,
-        52.9,
-        50.7,
+        52.8,
+        50.6,
         51.4
       ],
       "eq": [
@@ -19873,14 +19873,14 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
         1,
         -9.1,
         -16,
-        34.1,
+        34.3,
         1.5
       ],
       "grossMargin": [
@@ -19889,8 +19889,8 @@
         9,
         7.5,
         11.4,
-        5.7,
-        7.6
+        5.1,
+        9.1
       ],
       "roe": [
         null,
@@ -19907,7 +19907,7 @@
         0.7,
         null,
         null,
-        11.8,
+        11.9,
         0.8
       ],
       "zscore": 1.27,
@@ -20006,7 +20006,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -20052,8 +20052,8 @@
         0,
         8.3,
         24.3,
-        33.7,
-        26.2,
+        33.6,
+        26.1,
         10.8
       ],
       "cogs": [
@@ -20061,7 +20061,7 @@
         0,
         -7.5,
         -22.9,
-        -31.7,
+        -31.6,
         -23.2,
         -8.1
       ],
@@ -20077,18 +20077,18 @@
       "asset": [
         0,
         0,
-        44.3,
+        44.2,
         59.6,
         62.9,
         68.4,
-        77.8
+        77.7
       ],
       "eq": [
         0,
         0,
         17.5,
         28,
-        28.4,
+        28.3,
         28.9,
         29.8
       ],
@@ -20139,7 +20139,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -20154,8 +20154,8 @@
         null,
         9.6,
         5.8,
-        5.9,
-        11.5,
+        6,
+        11.1,
         25
       ],
       "roe": [
@@ -20210,17 +20210,17 @@
       "asset": [
         0,
         0,
-        71,
+        70.9,
         90.7,
-        95.9,
-        104.5,
-        123.9
+        95.8,
+        104.4,
+        123.8
       ],
       "eq": [
         0,
         0,
         18.3,
-        17,
+        16.9,
         16.9,
         14.5,
         15.5
@@ -20229,7 +20229,7 @@
         0,
         0,
         1.1,
-        1.7,
+        1.6,
         2.3,
         2.5,
         0.9
@@ -20267,12 +20267,12 @@
         0,
         0,
         0,
-        0.7,
-        0.7
+        0.6,
+        0.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -20303,7 +20303,7 @@
       "roa": [
         null,
         null,
-        1.5,
+        1.6,
         null,
         null,
         null,
@@ -20316,8 +20316,8 @@
       "rev": [
         0,
         0,
-        42.3,
-        41.2,
+        42.2,
+        41.1,
         43.9,
         43.9,
         12.2
@@ -20343,11 +20343,11 @@
       "asset": [
         0,
         0,
-        126.8,
-        136.7,
-        145.1,
-        152.9,
-        151.3
+        126.7,
+        136.6,
+        145,
+        152.8,
+        151.2
       ],
       "eq": [
         0,
@@ -20382,7 +20382,7 @@
         15.5,
         7.7,
         15.3,
-        7.2,
+        7.1,
         3.4
       ],
       "ocf": [
@@ -20401,15 +20401,15 @@
         3.4,
         4.1,
         4,
-        2.5
+        2.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
-        22.9,
+        23,
         14.6,
         15.3,
         4.1,
@@ -20418,8 +20418,8 @@
       "grossMargin": [
         null,
         null,
-        53.7,
-        45.9,
+        53.6,
+        45.7,
         38.7,
         39.2,
         34.4
@@ -20436,7 +20436,7 @@
       "roa": [
         null,
         null,
-        7.6,
+        7.7,
         4.4,
         4.6,
         1.2,
@@ -20629,7 +20629,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -20765,7 +20765,7 @@
         0,
         0,
         65.3,
-        66.8,
+        66.7,
         69.3,
         72.8,
         18.5
@@ -20793,8 +20793,8 @@
         0,
         131.5,
         120.7,
-        117.5,
-        114,
+        117.4,
+        113.9,
         110.1
       ],
       "eq": [
@@ -20802,7 +20802,7 @@
         0,
         48.1,
         49.4,
-        51.8,
+        51.7,
         50.1,
         52.1
       ],
@@ -20853,7 +20853,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -20867,7 +20867,7 @@
         null,
         null,
         21.9,
-        20.4,
+        20.2,
         20.1,
         17.6,
         17.8
@@ -20986,7 +20986,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -21119,7 +21119,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -21248,11 +21248,11 @@
         0,
         0,
         0.4,
-        2.2
+        2.1
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -21387,7 +21387,7 @@
       "rev": [
         0,
         0,
-        20.9,
+        20.8,
         19.6,
         18,
         18,
@@ -21399,7 +21399,7 @@
         -18,
         -17,
         -15.3,
-        -15.3,
+        -15.2,
         -3.9
       ],
       "net": [
@@ -21426,7 +21426,7 @@
         40.6,
         43.7,
         49,
-        54,
+        53.9,
         60.2
       ],
       "interest": [
@@ -21476,11 +21476,11 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
-        40.7,
+        40.9,
         15.8,
         30,
         27.8,
@@ -21489,10 +21489,10 @@
       "grossMargin": [
         null,
         null,
-        13.9,
+        13.5,
         13.3,
         15,
-        15,
+        15.6,
         17
       ],
       "roe": [
@@ -21513,8 +21513,8 @@
         7,
         7.8
       ],
-      "zscore": 2.56,
-      "mos": 15.7
+      "zscore": 2.55,
+      "mos": 15.6
     },
     "TOBA": {
       "rev": [
@@ -21532,7 +21532,7 @@
         -9.1,
         -8,
         -5.7,
-        -6.2,
+        -6.1,
         -1.2
       ],
       "net": [
@@ -21541,17 +21541,17 @@
         1.1,
         0.1,
         0.5,
-        -3,
+        -2.9,
         -0.4
       ],
       "asset": [
         0,
         0,
-        16.5,
-        17.3,
         16.4,
+        17.3,
+        16.3,
         14.5,
-        13.8
+        13.7
       ],
       "eq": [
         0,
@@ -21559,7 +21559,7 @@
         6.2,
         6,
         6.5,
-        3.6,
+        3.5,
         2.7
       ],
       "interest": [
@@ -21605,18 +21605,18 @@
         4.2,
         0,
         3,
-        4.7
+        4.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
         9.5,
         1.1,
         7,
-        -44.8,
+        -43.3,
         -26.7
       ],
       "grossMargin": [
@@ -21625,7 +21625,7 @@
         21.6,
         13,
         19.7,
-        7.5,
+        9,
         20
       ],
       "roe": [
@@ -21642,7 +21642,7 @@
         null,
         6.7,
         0.6,
-        3,
+        3.1,
         null,
         null
       ],
@@ -21656,17 +21656,17 @@
         43.5,
         39.5,
         32.7,
-        128.4,
-        52
+        128.3,
+        51.9
       ],
       "cogs": [
         0,
         0,
         -43.9,
-        -38.1,
+        -38,
         -29.8,
-        -129.2,
-        -213.7
+        -129.1,
+        -213.5
       ],
       "net": [
         0,
@@ -21680,11 +21680,11 @@
       "asset": [
         0,
         0,
-        90.2,
+        90.1,
         102.6,
         103.5,
-        225.4,
-        260.2
+        225.2,
+        260
       ],
       "eq": [
         0,
@@ -21716,7 +21716,7 @@
       "fcf": [
         0,
         0,
-        -6.7,
+        -6.6,
         0.7,
         -10.3,
         -7.1,
@@ -21738,11 +21738,11 @@
         0.1,
         0.1,
         0.1,
-        0.5
+        0.4
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -21756,7 +21756,7 @@
         null,
         null,
         -0.9,
-        3.5,
+        3.8,
         8.9,
         -0.6,
         null
@@ -21875,7 +21875,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -21949,7 +21949,7 @@
         3.9,
         6,
         9.7,
-        13.6,
+        13.5,
         22.3
       ],
       "eq": [
@@ -22008,7 +22008,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -22141,7 +22141,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -22274,7 +22274,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -22407,7 +22407,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -22540,7 +22540,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -22669,11 +22669,11 @@
         0,
         0,
         1.2,
-        4.8
+        4.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -22939,7 +22939,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -23072,7 +23072,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -23205,7 +23205,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -23338,7 +23338,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -23604,7 +23604,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -23737,7 +23737,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -23866,11 +23866,11 @@
         0,
         0,
         2.3,
-        1
+        0.9
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -24003,7 +24003,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -24132,11 +24132,11 @@
         6.8,
         7.1,
         8.7,
-        10.1
+        10.2
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -24402,7 +24402,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -24475,8 +24475,8 @@
         0,
         6.9,
         6.8,
-        6.5,
-        6.8,
+        6.4,
+        6.7,
         10
       ],
       "eq": [
@@ -24513,7 +24513,7 @@
         0.1,
         -0.1,
         0.2,
-        -2.1
+        -2
       ],
       "ocf": [
         0,
@@ -24535,7 +24535,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -24568,12 +24568,12 @@
         null,
         null,
         7.4,
-        4.6,
-        5.9,
+        4.7,
+        6,
         16
       ],
-      "zscore": 1.54,
-      "mos": 12.6
+      "zscore": 1.57,
+      "mos": 12.7
     },
     "BWPT": {
       "rev": [
@@ -24668,7 +24668,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -24801,7 +24801,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -25067,7 +25067,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -25200,7 +25200,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -25599,7 +25599,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -25865,7 +25865,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -25998,7 +25998,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -26051,7 +26051,7 @@
       "cogs": [
         0,
         0,
-        -4,
+        -3.9,
         -5.9,
         -6.4,
         -7.1,
@@ -26131,7 +26131,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -26144,7 +26144,7 @@
       "grossMargin": [
         null,
         null,
-        9.1,
+        11.4,
         13.2,
         16.9,
         21.1,
@@ -26264,7 +26264,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -26348,7 +26348,7 @@
         0.9,
         1,
         1,
-        1
+        0.9
       ],
       "interest": [
         0,
@@ -26397,7 +26397,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -26530,7 +26530,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -26663,7 +26663,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -26796,7 +26796,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -26929,7 +26929,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -27062,7 +27062,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -27191,11 +27191,11 @@
         6.3,
         9.9,
         5.6,
-        9.4
+        9.3
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -27328,7 +27328,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -27461,7 +27461,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -27506,7 +27506,7 @@
         0,
         0,
         66.6,
-        43.4,
+        43.3,
         42.1,
         34.4,
         11
@@ -27516,15 +27516,15 @@
         0,
         -31.8,
         -29.8,
-        -29.5,
+        -29.4,
         -25.6,
-        -8
+        -7.9
       ],
       "net": [
         0,
         0,
-        22,
-        9.2,
+        21.9,
+        9.1,
         6.8,
         3.5,
         1
@@ -27533,7 +27533,7 @@
         0,
         0,
         48.3,
-        40.1,
+        40,
         44.1,
         44.1,
         46.3
@@ -27541,11 +27541,11 @@
       "eq": [
         0,
         0,
-        35.9,
+        35.8,
         32.7,
         35.3,
-        34.8,
-        34.8
+        34.7,
+        34.7
       ],
       "interest": [
         0,
@@ -27590,16 +27590,16 @@
         35.4,
         11.1,
         13.6,
-        4
+        3.9
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
-        33,
-        21.2,
+        32.9,
+        21,
         16.2,
         10.2,
         9.1
@@ -27608,16 +27608,16 @@
         null,
         null,
         52.3,
-        31.3,
-        29.9,
+        31.2,
+        30.2,
         25.6,
-        27.3
+        28.2
       ],
       "roe": [
         null,
         null,
-        61.3,
-        28.1,
+        61.2,
+        27.8,
         19.3,
         10.1,
         11.5
@@ -27626,13 +27626,13 @@
         null,
         null,
         null,
-        22.9,
+        22.7,
         15.4,
         7.9,
         8.6
       ],
-      "zscore": 3.56,
-      "mos": 18.7
+      "zscore": 3.53,
+      "mos": 18.6
     },
     "JARR": {
       "rev": [
@@ -27727,7 +27727,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -27860,7 +27860,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -27993,7 +27993,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -28126,7 +28126,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -28255,11 +28255,11 @@
         0,
         0,
         0.8,
-        1.9
+        1.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -29053,11 +29053,11 @@
         1.6,
         2.1,
         3,
-        4.9
+        5.3
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -29190,7 +29190,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -29323,7 +29323,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -29456,7 +29456,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -29585,11 +29585,11 @@
         2.7,
         3.4,
         4.1,
-        6.2
+        6.3
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -29718,11 +29718,11 @@
         3,
         2.8,
         3.6,
-        9.8
+        10.1
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -29855,7 +29855,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -29988,7 +29988,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -30121,7 +30121,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -30250,11 +30250,11 @@
         3.4,
         6.7,
         3.5,
-        5.7
+        5.5
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -30382,12 +30382,12 @@
         2,
         0,
         0,
-        1.4,
-        1.4
+        1.3,
+        1.3
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -30516,11 +30516,11 @@
         12.7,
         8.2,
         1.4,
-        9.8
+        9.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -30653,7 +30653,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -30786,7 +30786,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -30919,7 +30919,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -31052,7 +31052,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -31107,7 +31107,7 @@
         0,
         -3.2,
         -2.9,
-        -3.1,
+        -3,
         -3.7,
         -0.8
       ],
@@ -31123,18 +31123,18 @@
       "asset": [
         0,
         0,
-        45.4,
-        54.2,
-        54.9,
+        45.3,
+        54.1,
+        54.8,
         55.4,
-        55.1
+        55
       ],
       "eq": [
         0,
         0,
-        23.1,
+        23,
         36,
-        36.8,
+        36.7,
         37.5,
         37.7
       ],
@@ -31185,7 +31185,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -31200,7 +31200,7 @@
         null,
         54.9,
         60.8,
-        58.1,
+        59.5,
         53.2,
         61.9
       ],
@@ -31451,7 +31451,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -31584,7 +31584,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -31850,7 +31850,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -31983,7 +31983,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -32116,7 +32116,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -32245,11 +32245,11 @@
         9.7,
         13.6,
         14.4,
-        13.4
+        13.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -32515,7 +32515,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -32648,7 +32648,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -32777,11 +32777,11 @@
         0.7,
         1.2,
         0.9,
-        2.9
+        2.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -32914,7 +32914,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -33042,12 +33042,12 @@
         8.2,
         18.7,
         16,
-        9.9,
-        9.9
+        9.8,
+        9.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -33180,7 +33180,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -33313,7 +33313,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -33446,7 +33446,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -33579,7 +33579,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -33663,7 +33663,7 @@
         5.1,
         5.3,
         5.7,
-        6
+        5.9
       ],
       "interest": [
         0,
@@ -33712,7 +33712,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -33738,7 +33738,7 @@
         7.8,
         7.5,
         12.3,
-        13.3
+        13.6
       ],
       "roa": [
         null,
@@ -33845,7 +33845,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -33978,7 +33978,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -34244,7 +34244,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -34377,7 +34377,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -34510,7 +34510,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -34643,7 +34643,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -34776,7 +34776,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -34909,7 +34909,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -35042,7 +35042,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -35175,7 +35175,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -35304,11 +35304,11 @@
         10.2,
         8.9,
         7.9,
-        7.7
+        7.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -35437,11 +35437,11 @@
         0,
         3.7,
         4.6,
-        6.5
+        6.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -35574,7 +35574,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -35703,11 +35703,11 @@
         0.8,
         1,
         1.7,
-        5.4
+        5.1
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -35840,7 +35840,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -35973,7 +35973,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -36106,7 +36106,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -36239,7 +36239,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -36372,7 +36372,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -36505,7 +36505,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -36638,7 +36638,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -36767,11 +36767,11 @@
         4,
         5.7,
         7.1,
-        11.4
+        11.3
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -36904,7 +36904,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -37037,7 +37037,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -37170,7 +37170,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -37303,7 +37303,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -37432,11 +37432,11 @@
         17.9,
         14.4,
         12.5,
-        20.9
+        21.2
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -37565,11 +37565,11 @@
         5.5,
         7.6,
         6.1,
-        4.1
+        4.2
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -37702,7 +37702,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -37831,11 +37831,11 @@
         5.4,
         4.8,
         6.2,
-        6.8
+        6.9
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -37964,11 +37964,11 @@
         1.7,
         1.7,
         4.4,
-        4.7
+        4.5
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -38097,11 +38097,11 @@
         2,
         0.6,
         2.4,
-        7.8
+        7.5
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -38234,7 +38234,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -38367,7 +38367,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -38411,11 +38411,11 @@
       "rev": [
         0,
         0,
-        28.4,
+        28.3,
         33.5,
         32.2,
         27.1,
-        6.9
+        6.8
       ],
       "cogs": [
         0,
@@ -38449,7 +38449,7 @@
         0,
         4.7,
         5,
-        3.4,
+        3.3,
         0.9,
         0.1
       ],
@@ -38500,7 +38500,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -38508,16 +38508,16 @@
         2.1,
         -3.4,
         -7.7,
-        -7.2
+        -7.4
       ],
       "grossMargin": [
         null,
         null,
-        13,
+        12.7,
         13.1,
         9,
         3,
-        4.3
+        2.9
       ],
       "roe": [
         null,
@@ -38633,7 +38633,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -38895,11 +38895,11 @@
         5.9,
         0,
         3.6,
-        5
+        4.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -39028,11 +39028,11 @@
         1.4,
         2.2,
         2.6,
-        3.5
+        3.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -39165,7 +39165,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -39294,11 +39294,11 @@
         14.3,
         14.9,
         11,
-        7.8
+        7.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -39427,11 +39427,11 @@
         6.1,
         10.9,
         7.8,
-        8.9
+        8.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -39564,7 +39564,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -39674,7 +39674,7 @@
         6.7,
         3.3,
         -2,
-        -12.9,
+        -12.8,
         1.1
       ],
       "ocf": [
@@ -39697,7 +39697,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -39743,7 +39743,7 @@
         0,
         17.1,
         14.4,
-        16.1,
+        16,
         14.2,
         4.3
       ],
@@ -39751,7 +39751,7 @@
         0,
         0,
         -15.6,
-        -14.8,
+        -14.7,
         -15.9,
         -14,
         -4.1
@@ -39778,7 +39778,7 @@
         0,
         0,
         8.4,
-        7.6,
+        7.5,
         7.2,
         6.9,
         7
@@ -39830,7 +39830,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -39844,8 +39844,8 @@
         null,
         null,
         8.8,
-        -2.8,
-        1.2,
+        -2.1,
+        0.6,
         1.4,
         4.7
       ],
@@ -39901,9 +39901,9 @@
       "asset": [
         0,
         0,
-        65.7,
+        65.6,
         56.9,
-        54.2,
+        54.1,
         53.6,
         60
       ],
@@ -39959,11 +39959,11 @@
         14.5,
         6.2,
         0.8,
-        0.7
+        0.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -39994,7 +39994,7 @@
       "roa": [
         null,
         null,
-        12.6,
+        12.7,
         3.9,
         0.4,
         0.2,
@@ -40096,7 +40096,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -40225,11 +40225,11 @@
         1.7,
         1.2,
         3.5,
-        7.4
+        7.3
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -40362,7 +40362,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -40491,11 +40491,11 @@
         2.7,
         2.7,
         3.6,
-        8
+        7.9
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -40624,11 +40624,11 @@
         4.2,
         3.6,
         2.7,
-        15.9
+        15.5
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -40761,7 +40761,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -40894,7 +40894,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -41023,11 +41023,11 @@
         0,
         1.8,
         2.3,
-        7.2
+        7.4
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -41156,11 +41156,11 @@
         6.6,
         9.2,
         14.1,
-        15.1
+        14.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -41293,7 +41293,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -41426,7 +41426,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -41559,7 +41559,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -41692,7 +41692,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -41825,7 +41825,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -41958,7 +41958,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -42091,7 +42091,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -42220,11 +42220,11 @@
         7.7,
         8.9,
         5.1,
-        7.9
+        8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -42353,11 +42353,11 @@
         0.9,
         1.1,
         1.9,
-        6.4
+        6.1
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -42486,11 +42486,11 @@
         1.3,
         1.3,
         1.8,
-        2.9
+        2.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -42619,11 +42619,11 @@
         4.6,
         9.6,
         9.6,
-        9.5
+        9.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -42756,7 +42756,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -42889,7 +42889,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -43022,7 +43022,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -43076,7 +43076,7 @@
         0,
         0,
         -0.9,
-        -1.3,
+        -1.2,
         -2.2,
         -2.2,
         -1.1
@@ -43095,9 +43095,9 @@
         0,
         14.8,
         15.7,
-        15.9,
+        15.8,
         15,
-        11.4
+        11.3
       ],
       "eq": [
         0,
@@ -43150,12 +43150,12 @@
         0,
         0,
         0,
-        33.6,
-        33.6
+        33.9,
+        33.9
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -43169,7 +43169,7 @@
         null,
         null,
         50,
-        58.1,
+        61.3,
         48.8,
         58.5,
         45
@@ -43190,7 +43190,7 @@
         null,
         1.3,
         4.7,
-        10.5
+        10.6
       ],
       "zscore": 1.14,
       "mos": 11.4
@@ -43288,7 +43288,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -43421,7 +43421,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -43554,7 +43554,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -43687,7 +43687,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -43816,11 +43816,11 @@
         9.9,
         5.7,
         4.4,
-        5
+        5.1
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -43949,11 +43949,11 @@
         6.8,
         6.1,
         8,
-        7.4
+        7.5
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -44025,9 +44025,9 @@
         0,
         0,
         21,
-        23.1,
+        23,
         23.6,
-        26.2,
+        26.1,
         27.4
       ],
       "eq": [
@@ -44086,7 +44086,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -44170,7 +44170,7 @@
         1,
         1,
         0.6,
-        0.9
+        0.8
       ],
       "interest": [
         0,
@@ -44219,7 +44219,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -44352,7 +44352,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -44481,11 +44481,11 @@
         5.3,
         7.1,
         8,
-        9
+        8.8
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -44618,7 +44618,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -44747,11 +44747,11 @@
         7.1,
         0,
         3.1,
-        14.1
+        14.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -44884,7 +44884,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -45013,11 +45013,11 @@
         2.9,
         12.2,
         1.8,
-        11.5
+        11.7
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -45145,12 +45145,12 @@
         0,
         1.6,
         4.3,
-        1.7,
-        1.7
+        1.6,
+        1.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -45283,7 +45283,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -45416,7 +45416,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -45549,7 +45549,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -45682,7 +45682,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -45815,7 +45815,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -45944,11 +45944,11 @@
         3.8,
         6.3,
         5.2,
-        12.1
+        11.9
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -46077,11 +46077,11 @@
         4.1,
         15.3,
         3.9,
-        6.8
+        6.6
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -46214,7 +46214,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
@@ -46480,7 +46480,7 @@
       ],
       "source": "yahoo",
       "sourceLabel": "Yahoo Finance (tahunan + kuartal 2026 terbaru)",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "npm": [
         null,
         null,
