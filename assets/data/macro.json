@@ -1,15 +1,15 @@
 {
  "inflation": {
-  "value": 3.23,
-  "period": "2026-10",
-  "label": "Okt 2026",
+  "value": 3.01,
+  "period": "2026-11",
+  "label": "Nov 2026",
   "asOf": "2026-12-01"
  },
  "sbn10y": {
   "value": 7.7,
   "asOf": "2026-11-29"
  },
- "builtAt": "2026-12-01T05:02:17.192Z",
+ "builtAt": "2026-12-01T06:02:38.271Z",
  "biRate": {
   "value": 6,
   "asOf": "2026-11-18",
