@@ -15,8 +15,8 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-12-02T22:09:03.367Z",
-  "stooqUpdated": 165,
+  "builtAt": "2026-12-02T23:04:07.207Z",
+  "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
    "lpsRate": {
@@ -420,7 +420,7 @@
    "country": "Germany",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 4.4,
+   "cagr": 4.3,
    "aum": "$1.8 B",
    "expense": 0.5,
    "risk": "Moderat",
@@ -838,7 +838,7 @@
    "country": "Chile",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": -0.7,
+   "cagr": -0.6,
    "aum": "$320 M",
    "expense": 0.58,
    "risk": "Tinggi",
