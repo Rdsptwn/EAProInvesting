@@ -15,7 +15,7 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-12-02T18:03:49.281Z",
+  "builtAt": "2026-12-02T19:04:31.134Z",
   "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
@@ -477,7 +477,7 @@
    "country": "Netherlands",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9.8,
+   "cagr": 9.7,
    "aum": "$980 M",
    "expense": 0.5,
    "risk": "Moderat",
@@ -629,7 +629,7 @@
    "country": "China",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 0.8,
+   "cagr": 0.9,
    "aum": "$5.8 B",
    "expense": 0.59,
    "risk": "Tinggi",
@@ -705,7 +705,7 @@
    "country": "Mexico",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 5.3,
+   "cagr": 5.4,
    "aum": "$1.9 B",
    "expense": 0.5,
    "risk": "Tinggi",
@@ -819,7 +819,7 @@
    "country": "UAE",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 3.2,
+   "cagr": 3.3,
    "aum": "$140 M",
    "expense": 0.59,
    "risk": "Moderat-Tinggi",
@@ -838,7 +838,7 @@
    "country": "Chile",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": -0.7,
+   "cagr": -0.6,
    "aum": "$320 M",
    "expense": 0.58,
    "risk": "Tinggi",
@@ -1372,7 +1372,7 @@
    "country": "Japan",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 13.7,
+   "cagr": 13.6,
    "aum": "$4.1 B",
    "expense": 0.48,
    "risk": "Moderat",
@@ -1803,7 +1803,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 16.4,
+   "cagr": 16.5,
    "aum": "$6.2 B",
    "expense": 0.41,
    "risk": "Tinggi",
@@ -2031,7 +2031,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 15.2,
+   "cagr": 15.4,
    "aum": "$650 M",
    "expense": 0.47,
    "risk": "Tinggi",
@@ -2991,7 +2991,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 12.3,
+   "cagr": 12.2,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3428,7 +3428,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 10.7,
+   "cagr": 10.6,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -3542,7 +3542,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 1.5,
+   "cagr": 1.4,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -3694,7 +3694,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 2.7,
+   "cagr": 2.6,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -3827,7 +3827,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 15.8,
+   "cagr": 15.9,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3846,7 +3846,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 17.9,
+   "cagr": 18,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3903,7 +3903,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 18.9,
+   "cagr": 18.8,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -3941,7 +3941,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.4,
+   "cagr": 8.3,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -4036,7 +4036,7 @@
    "country": "Emerging Markets",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": -3.4,
+   "cagr": -3.5,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -4511,7 +4511,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": -23.9,
+   "cagr": -23.7,
    "aum": null,
    "expense": null,
    "risk": "Ekstrem",
@@ -6342,7 +6342,7 @@
    "ticker": "SMH",
    "name": "VanEck Semiconductor ETF",
    "focus": "Semikonduktor Global",
-   "cagr10y": 29.1,
+   "cagr10y": 29,
    "basis": "pasar",
    "stooq": "smh.us",
    "yearly": [
@@ -6384,7 +6384,7 @@
     },
     {
      "year": 2026,
-     "return": 27.6
+     "return": 27.4
     }
    ]
   },
@@ -6436,7 +6436,7 @@
     },
     {
      "year": 2026,
-     "return": 8.8
+     "return": 8.7
     }
    ]
   },
@@ -6488,7 +6488,7 @@
     },
     {
      "year": 2026,
-     "return": 8.6
+     "return": 8.5
     }
    ]
   },
@@ -6592,7 +6592,7 @@
     },
     {
      "year": 2026,
-     "return": -15.6
+     "return": -15.5
     }
    ]
   },
@@ -6696,7 +6696,7 @@
     },
     {
      "year": 2026,
-     "return": 30.1
+     "return": 30
     }
    ]
   },
@@ -6748,7 +6748,7 @@
     },
     {
      "year": 2026,
-     "return": 39.3
+     "return": 39.1
     }
    ]
   },
@@ -6800,7 +6800,7 @@
     },
     {
      "year": 2026,
-     "return": 9.7
+     "return": 9.8
     }
    ]
   },
@@ -6862,7 +6862,7 @@
    "ticker": "VNQ",
    "name": "Vanguard Real Estate ETF",
    "focus": "Properti / REIT AS",
-   "cagr10y": 1.5,
+   "cagr10y": 1.4,
    "basis": "pasar",
    "stooq": "vnq.us",
    "yearly": [
@@ -6904,7 +6904,7 @@
     },
     {
      "year": 2026,
-     "return": 7.9
+     "return": 7.6
     }
    ]
   },
@@ -7008,7 +7008,7 @@
     },
     {
      "year": 2026,
-     "return": -6.6
+     "return": -6.7
     }
    ]
   },
@@ -7112,7 +7112,7 @@
     },
     {
      "year": 2026,
-     "return": -8.3
+     "return": -8.5
     }
    ]
   },
@@ -7164,7 +7164,7 @@
     },
     {
      "year": 2026,
-     "return": -41.5
+     "return": -41.4
     }
    ]
   },
