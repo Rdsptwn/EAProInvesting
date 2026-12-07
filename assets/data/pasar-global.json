@@ -15,7 +15,7 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-12-07T21:04:11.110Z",
+  "builtAt": "2026-12-07T22:03:37.999Z",
   "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
@@ -875,7 +875,7 @@
    "country": "Peru",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 8.8,
+   "cagr": 8.9,
    "aum": "$110 M",
    "expense": 0.58,
    "risk": "Tinggi",
@@ -969,7 +969,7 @@
    "country": "Greece",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 12.8,
+   "cagr": 12.9,
    "aum": "$310 M",
    "expense": 0.65,
    "risk": "Tinggi",
@@ -1353,7 +1353,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 1.5,
+   "cagr": 1.6,
    "aum": "$33 B",
    "expense": 0.35,
    "risk": "Moderat",
@@ -2421,7 +2421,7 @@
    "country": "Kuwait",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 5.3,
+   "cagr": 5.4,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -2429,7 +2429,7 @@
    "desc": "Saham Kuwait, dominan perbankan.",
    "status": "etf-as",
    "cagrBasis": "stooq",
-   "dataAsOf": "2026-12-07",
+   "dataAsOf": "2026-12-03",
    "stooq": "kwt.us",
    "cagrYears": 6.2
   },
@@ -2573,7 +2573,7 @@
    "country": "Emerging Markets",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 4.6,
+   "cagr": 4.7,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -6956,7 +6956,7 @@
     },
     {
      "year": 2026,
-     "return": -5.6
+     "return": -5.5
     }
    ]
   },
