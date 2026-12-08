@@ -1,14 +1,14 @@
 {
   "meta": {
     "source": "Yahoo Finance",
-    "built": "2026-12-08T03:01:20.319Z",
+    "built": "2026-12-08T04:01:20.963Z",
     "tz": "WIB",
     "tickerCount": 263
   },
   "ihsg": {
-    "price": 5387.04,
+    "price": 5370.37,
     "prevClose": 5358,
-    "changePct": 0.54,
+    "changePct": 0.23,
     "high52": 9174.474,
     "low52": 4824.364,
     "support": 5125,
@@ -18,9 +18,9 @@
     "name": "IDX COMPOSITE"
   },
   "usdIdr": {
-    "price": 18324,
+    "price": 18370,
     "prevClose": 18378.7,
-    "changePct": -0.3,
+    "changePct": -0.05,
     "high52": 18446,
     "low52": 16438.2,
     "support": 17850,
@@ -32,9 +32,9 @@
   "id10y": null,
   "quotes": {
     "AADI": {
-      "price": 9475,
+      "price": 9450,
       "prevClose": 9350,
-      "changePct": 1.34,
+      "changePct": 1.07,
       "high52": 12925,
       "low52": 6750,
       "support": 9350,
@@ -44,9 +44,9 @@
       "name": "PT Adaro Andalan Indonesia Tbk"
     },
     "AALI": {
-      "price": 9625,
+      "price": 9550,
       "prevClose": 9625,
-      "changePct": 0,
+      "changePct": -0.78,
       "high52": 10100,
       "low52": 5825,
       "support": 9200,
@@ -68,9 +68,9 @@
       "name": "PT Mahaka Media Tbk"
     },
     "ABMM": {
-      "price": 2830,
+      "price": 2800,
       "prevClose": 2830,
-      "changePct": 0,
+      "changePct": -1.06,
       "high52": 3190,
       "low52": 2120,
       "support": 2540,
@@ -81,8 +81,8 @@
     },
     "ACST": {
       "price": 70,
-      "prevClose": 72,
-      "changePct": -2.78,
+      "prevClose": 70,
+      "changePct": 0,
       "high52": 194,
       "low52": 66,
       "support": 70,
@@ -116,9 +116,9 @@
       "name": "PT Adhi Karya (Persero) Tbk"
     },
     "ADMG": {
-      "price": 175,
+      "price": 171,
       "prevClose": 171,
-      "changePct": 2.34,
+      "changePct": 0,
       "high52": 310,
       "low52": 155,
       "support": 171,
@@ -128,9 +128,9 @@
       "name": "PT. Polychem Indonesia Tbk"
     },
     "ADMR": {
-      "price": 1225,
+      "price": 1205,
       "prevClose": 1225,
-      "changePct": 0,
+      "changePct": -1.63,
       "high52": 2320,
       "low52": 1080,
       "support": 1110,
@@ -152,21 +152,21 @@
       "name": "PT Alamtri Resources Indonesia Tbk"
     },
     "AGII": {
-      "price": 3510,
+      "price": 3470,
       "prevClose": 3470,
-      "changePct": 1.15,
+      "changePct": 0,
       "high52": 3800,
       "low52": 1400,
       "support": 3250,
-      "resistance": 3510,
+      "resistance": 3480,
       "avg": 3360,
       "currency": "IDR",
       "name": "PT Samator Indo Gas Tbk"
     },
     "AGRO": {
-      "price": 111,
+      "price": 112,
       "prevClose": 111,
-      "changePct": 0,
+      "changePct": 0.9,
       "high52": 268,
       "low52": 101,
       "support": 107,
@@ -188,12 +188,12 @@
       "name": "PT Asuransi Harta Aman Pratama Tbk"
     },
     "ALII": {
-      "price": 690,
+      "price": 665,
       "prevClose": 695,
-      "changePct": -0.72,
+      "changePct": -4.32,
       "high52": 1470,
       "low52": 560,
-      "support": 690,
+      "support": 665,
       "resistance": 750,
       "avg": 685,
       "currency": "IDR",
@@ -212,21 +212,21 @@
       "name": "PT Asuransi Multi Artha Guna Tbk"
     },
     "AMMN": {
-      "price": 3790,
+      "price": 3760,
       "prevClose": 3740,
-      "changePct": 1.34,
+      "changePct": 0.53,
       "high52": 8450,
       "low52": 2710,
       "support": 3150,
-      "resistance": 3790,
+      "resistance": 3760,
       "avg": 3770,
       "currency": "IDR",
       "name": "PT Amman Mineral Internasional Tbk"
     },
     "ANJT": {
-      "price": 1220,
+      "price": 1295,
       "prevClose": 1260,
-      "changePct": -3.17,
+      "changePct": 2.78,
       "high52": 1950,
       "low52": 1020,
       "support": 1210,
@@ -236,9 +236,9 @@
       "name": "PT Austindo Nusantara Jaya Tbk"
     },
     "ANTM": {
-      "price": 2800,
+      "price": 2790,
       "prevClose": 2800,
-      "changePct": 0,
+      "changePct": -0.36,
       "high52": 4970,
       "low52": 2330,
       "support": 2610,
@@ -248,9 +248,9 @@
       "name": "PT Antam (Persero) Tbk"
     },
     "ARCI": {
-      "price": 895,
+      "price": 905,
       "prevClose": 900,
-      "changePct": -0.56,
+      "changePct": 0.56,
       "high52": 2120,
       "low52": 760,
       "support": 780,
@@ -260,9 +260,9 @@
       "name": "PT Archi Indonesia Tbk"
     },
     "ARKO": {
-      "price": 1260,
+      "price": 1250,
       "prevClose": 1260,
-      "changePct": 0,
+      "changePct": -0.79,
       "high52": 13000,
       "low52": 1095,
       "support": 1110,
@@ -272,9 +272,9 @@
       "name": "PT Arkora Hydro Tbk"
     },
     "ASGR": {
-      "price": 2290,
+      "price": 2280,
       "prevClose": 2220,
-      "changePct": 3.15,
+      "changePct": 2.7,
       "high52": 2680,
       "low52": 1145,
       "support": 2220,
@@ -308,9 +308,9 @@
       "name": "PT Autopedia Sukses Lestari Tbk"
     },
     "ASSA": {
-      "price": 486,
+      "price": 484,
       "prevClose": 484,
-      "changePct": 0.41,
+      "changePct": 0,
       "high52": 1315,
       "low52": 452,
       "support": 478,
@@ -320,12 +320,12 @@
       "name": "PT Adi Sarana Armada Tbk"
     },
     "AUTO": {
-      "price": 2860,
+      "price": 2880,
       "prevClose": 2900,
-      "changePct": -1.38,
+      "changePct": -0.69,
       "high52": 3520,
       "low52": 2230,
-      "support": 2860,
+      "support": 2880,
       "resistance": 3240,
       "avg": 3200,
       "currency": "IDR",
@@ -368,9 +368,9 @@
       "name": "PT Bach Multi Global Tbk."
     },
     "BALI": {
-      "price": 1125,
+      "price": 1130,
       "prevClose": 1155,
-      "changePct": -2.6,
+      "changePct": -2.16,
       "high52": 2190,
       "low52": 1060,
       "support": 1110,
@@ -380,9 +380,9 @@
       "name": "PT Bali Towerindo Sentra Tbk"
     },
     "BBCA": {
-      "price": 6075,
+      "price": 6050,
       "prevClose": 6050,
-      "changePct": 0.41,
+      "changePct": 0,
       "high52": 8375,
       "low52": 4740,
       "support": 5325,
@@ -392,9 +392,9 @@
       "name": "PT Bank Central Asia Tbk"
     },
     "BBHI": {
-      "price": 595,
+      "price": 590,
       "prevClose": 610,
-      "changePct": -2.46,
+      "changePct": -3.28,
       "high52": 1540,
       "low52": 545,
       "support": 575,
@@ -404,21 +404,21 @@
       "name": "PT Allo Bank Indonesia Tbk"
     },
     "BBNI": {
-      "price": 3590,
+      "price": 3570,
       "prevClose": 3600,
-      "changePct": -0.28,
+      "changePct": -0.83,
       "high52": 4730,
       "low52": 2830,
       "support": 3370,
       "resistance": 3690,
-      "avg": 3440,
+      "avg": 3430,
       "currency": "IDR",
       "name": "PT Bank Negara Indonesia (Persero) Tbk"
     },
     "BBRI": {
-      "price": 3070,
+      "price": 3050,
       "prevClose": 3080,
-      "changePct": -0.32,
+      "changePct": -0.97,
       "high52": 3980,
       "low52": 2460,
       "support": 2860,
@@ -428,9 +428,9 @@
       "name": "PT Bank Rakyat Indonesia (Persero) Tbk"
     },
     "BBTN": {
-      "price": 995,
+      "price": 985,
       "prevClose": 980,
-      "changePct": 1.53,
+      "changePct": 0.51,
       "high52": 1505,
       "low52": 825,
       "support": 955,
@@ -452,9 +452,9 @@
       "name": "PT MNC Kapital Indonesia Tbk"
     },
     "BDMN": {
-      "price": 4860,
+      "price": 4850,
       "prevClose": 4820,
-      "changePct": 0.83,
+      "changePct": 0.62,
       "high52": 5075,
       "low52": 2350,
       "support": 4540,
@@ -468,7 +468,7 @@
       "prevClose": 183,
       "changePct": 0,
       "high52": 500,
-      "low52": 182,
+      "low52": 181,
       "support": 183,
       "resistance": 260,
       "avg": 242,
@@ -512,9 +512,9 @@
       "name": "PT MNC Asia Holding Tbk"
     },
     "BINA": {
-      "price": 3790,
+      "price": 3770,
       "prevClose": 3790,
-      "changePct": 0,
+      "changePct": -0.53,
       "high52": 4950,
       "low52": 3110,
       "support": 3600,
@@ -524,9 +524,9 @@
       "name": "PT Bank Ina Perdana Tbk"
     },
     "BIPI": {
-      "price": 87,
+      "price": 89,
       "prevClose": 85,
-      "changePct": 2.35,
+      "changePct": 4.71,
       "high52": 342,
       "low52": 72,
       "support": 79,
@@ -584,9 +584,9 @@
       "name": "PT Bintang Mitra Semestaraya Tbk"
     },
     "BMTR": {
-      "price": 69,
+      "price": 70,
       "prevClose": 73,
-      "changePct": -5.48,
+      "changePct": -4.11,
       "high52": 204,
       "low52": 50,
       "support": 61,
@@ -632,9 +632,9 @@
       "name": "PT Barito Renewables Energy Tbk"
     },
     "BRIS": {
-      "price": 1120,
+      "price": 1115,
       "prevClose": 1105,
-      "changePct": 1.36,
+      "changePct": 0.9,
       "high52": 2480,
       "low52": 970,
       "support": 1105,
@@ -644,9 +644,9 @@
       "name": "PT Bank Syariah Indonesia Tbk"
     },
     "BRMS": {
-      "price": 312,
+      "price": 308,
       "prevClose": 298,
-      "changePct": 4.7,
+      "changePct": 3.36,
       "high52": 1385,
       "low52": 270,
       "support": 270,
@@ -656,9 +656,9 @@
       "name": "PT Bumi Resources Minerals Tbk"
     },
     "BRPT": {
-      "price": 725,
+      "price": 715,
       "prevClose": 695,
-      "changePct": 4.32,
+      "changePct": 2.88,
       "high52": 3940,
       "low52": 615,
       "support": 625,
@@ -684,7 +684,7 @@
       "prevClose": 408,
       "changePct": -0.49,
       "high52": 1010,
-      "low52": 402,
+      "low52": 400,
       "support": 406,
       "resistance": 486,
       "avg": 486,
@@ -704,9 +704,9 @@
       "name": "PT Bank Sinarmas Tbk"
     },
     "BUKA": {
-      "price": 107,
+      "price": 108,
       "prevClose": 107,
-      "changePct": 0,
+      "changePct": 0.93,
       "high52": 184,
       "low52": 90,
       "support": 103,
@@ -716,9 +716,9 @@
       "name": "PT Bukalapak.com Tbk."
     },
     "BULL": {
-      "price": 256,
+      "price": 254,
       "prevClose": 248,
-      "changePct": 3.23,
+      "changePct": 2.42,
       "high52": 685,
       "low52": 208,
       "support": 224,
@@ -728,9 +728,9 @@
       "name": "PT Buana Lintas Lautan Tbk"
     },
     "BUMI": {
-      "price": 149,
+      "price": 147,
       "prevClose": 143,
-      "changePct": 4.2,
+      "changePct": 2.8,
       "high52": 484,
       "low52": 112,
       "support": 119,
@@ -740,9 +740,9 @@
       "name": "PT Bumi Resources Tbk"
     },
     "BUVA": {
-      "price": 316,
+      "price": 312,
       "prevClose": 304,
-      "changePct": 3.95,
+      "changePct": 2.63,
       "high52": 2320,
       "low52": 250,
       "support": 274,
@@ -764,9 +764,9 @@
       "name": "PT Eagle High Plantations Tbk"
     },
     "BYAN": {
-      "price": 9150,
+      "price": 9125,
       "prevClose": 9175,
-      "changePct": -0.27,
+      "changePct": -0.54,
       "high52": 18650,
       "low52": 8125,
       "support": 8250,
@@ -788,9 +788,9 @@
       "name": "PT Cahayaputra Asa Keramik Tbk"
     },
     "CARS": {
-      "price": 86,
+      "price": 85,
       "prevClose": 85,
-      "changePct": 1.18,
+      "changePct": 0,
       "high52": 137,
       "low52": 75,
       "support": 83,
@@ -824,21 +824,21 @@
       "name": "PT Bangun Kosambi Sukses Tbk"
     },
     "CBRE": {
-      "price": 336,
-      "prevClose": 360,
-      "changePct": -6.67,
+      "price": 334,
+      "prevClose": 336,
+      "changePct": -0.6,
       "high52": 1250,
       "low52": 324,
-      "support": 336,
+      "support": 334,
       "resistance": 498,
-      "avg": 535,
+      "avg": 525,
       "currency": "IDR",
       "name": "PT Cakra Buana Resources Energi Tbk"
     },
     "CDIA": {
-      "price": 386,
+      "price": 382,
       "prevClose": 376,
-      "changePct": 2.66,
+      "changePct": 1.6,
       "high52": 1975,
       "low52": 306,
       "support": 310,
@@ -848,9 +848,9 @@
       "name": "PT Chandra Daya Investasi TBK."
     },
     "CFIN": {
-      "price": 372,
+      "price": 368,
       "prevClose": 378,
-      "changePct": -1.59,
+      "changePct": -2.65,
       "high52": 384,
       "low52": 290,
       "support": 332,
@@ -860,9 +860,9 @@
       "name": "PT. Clipan Finance Indonesia Tbk"
     },
     "CITA": {
-      "price": 2800,
+      "price": 2790,
       "prevClose": 2810,
-      "changePct": -0.36,
+      "changePct": -0.71,
       "high52": 5250,
       "low52": 2560,
       "support": 2770,
@@ -884,33 +884,33 @@
       "name": "PT Sariguna Primatirta Tbk"
     },
     "CMNP": {
-      "price": 1245,
+      "price": 1230,
       "prevClose": 1245,
-      "changePct": 0,
+      "changePct": -1.2,
       "high52": 2130,
       "low52": 1190,
-      "support": 1245,
+      "support": 1230,
       "resistance": 1280,
       "avg": 1310,
       "currency": "IDR",
       "name": "PT Citra Marga Nusaphala Persada Tbk"
     },
     "CTRA": {
-      "price": 454,
+      "price": 456,
       "prevClose": 458,
-      "changePct": -0.87,
+      "changePct": -0.44,
       "high52": 990,
       "low52": 452,
-      "support": 454,
+      "support": 456,
       "resistance": 535,
       "avg": 520,
       "currency": "IDR",
       "name": "PT Ciputra Development Tbk"
     },
     "CUAN": {
-      "price": 374,
+      "price": 372,
       "prevClose": 362,
-      "changePct": 3.31,
+      "changePct": 2.76,
       "high52": 2750,
       "low52": 314,
       "support": 320,
@@ -944,9 +944,9 @@
       "name": "PT DCI Indonesia Tbk"
     },
     "DEPO": {
-      "price": 196,
+      "price": 198,
       "prevClose": 199,
-      "changePct": -1.51,
+      "changePct": -0.5,
       "high52": 362,
       "low52": 182,
       "support": 194,
@@ -980,9 +980,9 @@
       "name": "PT Intiland Development Tbk"
     },
     "DMAS": {
-      "price": 164,
+      "price": 163,
       "prevClose": 163,
-      "changePct": 0.61,
+      "changePct": 0,
       "high52": 220,
       "low52": 127,
       "support": 163,
@@ -992,9 +992,9 @@
       "name": "PT Puradelta Lestari Tbk"
     },
     "DNET": {
-      "price": 9675,
+      "price": 9750,
       "prevClose": 9675,
-      "changePct": 0,
+      "changePct": 0.78,
       "high52": 11150,
       "low52": 8100,
       "support": 9600,
@@ -1004,9 +1004,9 @@
       "name": "PT Indoritel Makmur Internasional Tbk."
     },
     "DRMA": {
-      "price": 930,
+      "price": 935,
       "prevClose": 935,
-      "changePct": -0.53,
+      "changePct": 0,
       "high52": 1115,
       "low52": 805,
       "support": 930,
@@ -1016,9 +1016,9 @@
       "name": "PT Dharma Polimetal Tbk"
     },
     "DSNG": {
-      "price": 1310,
+      "price": 1305,
       "prevClose": 1325,
-      "changePct": -1.13,
+      "changePct": -1.51,
       "high52": 1875,
       "low52": 1045,
       "support": 1255,
@@ -1040,9 +1040,9 @@
       "name": "PT Dian Swastatika Sentosa Tbk"
     },
     "DUTI": {
-      "price": 4730,
+      "price": 4630,
       "prevClose": 4910,
-      "changePct": -3.67,
+      "changePct": -5.7,
       "high52": 4950,
       "low52": 3830,
       "support": 4330,
@@ -1052,12 +1052,12 @@
       "name": "PT Duta Pertiwi Tbk"
     },
     "ECII": {
-      "price": 120,
+      "price": 121,
       "prevClose": 121,
-      "changePct": -0.83,
+      "changePct": 0,
       "high52": 270,
       "low52": 107,
-      "support": 120,
+      "support": 121,
       "resistance": 135,
       "avg": 139,
       "currency": "IDR",
@@ -1076,9 +1076,9 @@
       "name": "PT Indointernet Tbk."
     },
     "ELSA": {
-      "price": 620,
+      "price": 615,
       "prevClose": 620,
-      "changePct": 0,
+      "changePct": -0.81,
       "high52": 1050,
       "low52": 490,
       "support": 565,
@@ -1112,9 +1112,9 @@
       "name": "PT Merdeka Gold Resources Tbk"
     },
     "EMTK": {
-      "price": 274,
+      "price": 272,
       "prevClose": 272,
-      "changePct": 0.74,
+      "changePct": 0,
       "high52": 1500,
       "low52": 256,
       "support": 256,
@@ -1124,9 +1124,9 @@
       "name": "PT Elang Mahkota Teknologi Tbk"
     },
     "ENRG": {
-      "price": 700,
+      "price": 690,
       "prevClose": 680,
-      "changePct": 2.94,
+      "changePct": 1.47,
       "high52": 2420,
       "low52": 505,
       "support": 530,
@@ -1136,9 +1136,9 @@
       "name": "PT Energi Mega Persada Tbk"
     },
     "ERAA": {
-      "price": 515,
+      "price": 520,
       "prevClose": 530,
-      "changePct": -2.83,
+      "changePct": -1.89,
       "high52": 655,
       "low52": 314,
       "support": 484,
@@ -1172,12 +1172,12 @@
       "name": "PT ESSA Industries Indonesia Tbk."
     },
     "EURO": {
-      "price": 610,
+      "price": 620,
       "prevClose": 670,
-      "changePct": -8.96,
+      "changePct": -7.46,
       "high52": 3750,
       "low52": 232,
-      "support": 610,
+      "support": 620,
       "resistance": 910,
       "avg": 1015,
       "currency": "IDR",
@@ -1220,9 +1220,9 @@
       "name": "PT.MD Entertainment Tbk"
     },
     "GEMS": {
-      "price": 6875,
+      "price": 6850,
       "prevClose": 6825,
-      "changePct": 0.73,
+      "changePct": 0.37,
       "high52": 8875,
       "low52": 5625,
       "support": 6750,
@@ -1232,9 +1232,9 @@
       "name": "PT Golden Energy Mines Tbk"
     },
     "GHON": {
-      "price": 1530,
+      "price": 1535,
       "prevClose": 1530,
-      "changePct": 0,
+      "changePct": 0.33,
       "high52": 2400,
       "low52": 1430,
       "support": 1505,
@@ -1245,20 +1245,20 @@
     },
     "GIAA": {
       "price": 45,
-      "prevClose": 47,
-      "changePct": -4.26,
+      "prevClose": 45,
+      "changePct": 0,
       "high52": 117,
       "low52": 36,
-      "support": 40,
+      "support": 44,
       "resistance": 51,
       "avg": 46,
       "currency": "IDR",
       "name": "PT. Garuda Indonesia (Persero) Tbk"
     },
     "GJTL": {
-      "price": 1140,
+      "price": 1135,
       "prevClose": 1135,
-      "changePct": 0.44,
+      "changePct": 0,
       "high52": 1455,
       "low52": 950,
       "support": 1095,
@@ -1304,9 +1304,9 @@
       "name": "PT Visi Telekomunikasi Infrastruktur Tbk"
     },
     "GOLF": {
-      "price": 118,
+      "price": 119,
       "prevClose": 116,
-      "changePct": 1.72,
+      "changePct": 2.59,
       "high52": 454,
       "low52": 107,
       "support": 111,
@@ -1328,9 +1328,9 @@
       "name": "PT GoTo Gojek Tokopedia Tbk"
     },
     "GTSI": {
-      "price": 73,
+      "price": 72,
       "prevClose": 72,
-      "changePct": 1.39,
+      "changePct": 0,
       "high52": 520,
       "low52": 61,
       "support": 65,
@@ -1400,21 +1400,21 @@
       "name": "PT Inti Bangun Sejahtera Tbk"
     },
     "ICBP": {
-      "price": 7200,
+      "price": 7275,
       "prevClose": 7225,
-      "changePct": -0.35,
+      "changePct": 0.69,
       "high52": 8600,
       "low52": 5400,
       "support": 6475,
-      "resistance": 7225,
+      "resistance": 7275,
       "avg": 6600,
       "currency": "IDR",
       "name": "PT Indofood CBP Sukses Makmur Tbk"
     },
     "IMAS": {
-      "price": 690,
+      "price": 680,
       "prevClose": 675,
-      "changePct": 2.22,
+      "changePct": 0.74,
       "high52": 1410,
       "low52": 660,
       "support": 675,
@@ -1424,9 +1424,9 @@
       "name": "PT Indomobil Sukses Internasional Tbk"
     },
     "IMJS": {
-      "price": 137,
+      "price": 136,
       "prevClose": 136,
-      "changePct": 0.74,
+      "changePct": 0,
       "high52": 490.958,
       "low52": 118,
       "support": 136,
@@ -1448,9 +1448,9 @@
       "name": "PT Indofarma Tbk"
     },
     "INCO": {
-      "price": 3640,
+      "price": 3600,
       "prevClose": 3610,
-      "changePct": 0.83,
+      "changePct": -0.28,
       "high52": 7900,
       "low52": 2960,
       "support": 3210,
@@ -1460,9 +1460,9 @@
       "name": "PT Vale Indonesia Tbk"
     },
     "INDF": {
-      "price": 7350,
+      "price": 7375,
       "prevClose": 7300,
-      "changePct": 0.68,
+      "changePct": 1.03,
       "high52": 7600,
       "low52": 5850,
       "support": 6900,
@@ -1532,9 +1532,9 @@
       "name": "PT MNC Vision Networks Tbk"
     },
     "ITMA": {
-      "price": 995,
+      "price": 970,
       "prevClose": 1000,
-      "changePct": -0.5,
+      "changePct": -3,
       "high52": 2920,
       "low52": 935,
       "support": 945,
@@ -1544,9 +1544,9 @@
       "name": "PT Sumber Energi Andalan Tbk"
     },
     "ITMG": {
-      "price": 25025,
+      "price": 25000,
       "prevClose": 24800,
-      "changePct": 0.91,
+      "changePct": 0.81,
       "high52": 30700,
       "low52": 20900,
       "support": 23625,
@@ -1556,9 +1556,9 @@
       "name": "PT Indo Tambangraya Megah Tbk"
     },
     "JARR": {
-      "price": 2190,
+      "price": 2200,
       "prevClose": 2170,
-      "changePct": 0.92,
+      "changePct": 1.38,
       "high52": 4600,
       "low52": 1155,
       "support": 2170,
@@ -1568,9 +1568,9 @@
       "name": "PT Jhonlin Agro Raya Tbk"
     },
     "JECX": {
-      "price": 910,
+      "price": 920,
       "prevClose": 925,
-      "changePct": -1.62,
+      "changePct": -0.54,
       "high52": 1950,
       "low52": 845,
       "support": 885,
@@ -1580,9 +1580,9 @@
       "name": "PT Nitrasanata Dharma"
     },
     "JGLE": {
-      "price": 31,
+      "price": 30,
       "prevClose": 31,
-      "changePct": 0,
+      "changePct": -3.23,
       "high52": 109,
       "low52": 24,
       "support": 29,
@@ -1604,9 +1604,9 @@
       "name": "PT Jakarta International Hotels & Development Tbk"
     },
     "JSMR": {
-      "price": 2620,
+      "price": 2640,
       "prevClose": 2650,
-      "changePct": -1.13,
+      "changePct": -0.38,
       "high52": 3860,
       "low52": 1965,
       "support": 2500,
@@ -1628,9 +1628,9 @@
       "name": "PT Kimia Farma Tbk"
     },
     "KBAG": {
-      "price": 29,
+      "price": 27,
       "prevClose": 29,
-      "changePct": 0,
+      "changePct": -6.9,
       "high52": 68,
       "low52": 25,
       "support": 27,
@@ -1664,9 +1664,9 @@
       "name": "PT Ketrosden Triasmitra"
     },
     "KIJA": {
-      "price": 118,
+      "price": 117,
       "prevClose": 116,
-      "changePct": 1.72,
+      "changePct": 0.86,
       "high52": 364,
       "low52": 102,
       "support": 106,
@@ -1700,9 +1700,9 @@
       "name": "PT MNC Tourism Indonesia Tbk"
     },
     "KRAS": {
-      "price": 202,
+      "price": 200,
       "prevClose": 200,
-      "changePct": 1,
+      "changePct": 0,
       "high52": 422,
       "low52": 146,
       "support": 153,
@@ -1737,8 +1737,8 @@
     },
     "LPGI": {
       "price": 615,
-      "prevClose": 610,
-      "changePct": 0.82,
+      "prevClose": 615,
+      "changePct": 0,
       "high52": 830,
       "low52": 550,
       "support": 580,
@@ -1748,12 +1748,12 @@
       "name": "PT Lippo General Insurance Tbk"
     },
     "LPIN": {
-      "price": 450,
+      "price": 456,
       "prevClose": 456,
-      "changePct": -1.32,
+      "changePct": 0,
       "high52": 490,
       "low52": 360,
-      "support": 450,
+      "support": 452,
       "resistance": 476,
       "avg": 448,
       "currency": "IDR",
@@ -1772,21 +1772,21 @@
       "name": "PT Lippo Karawaci Tbk"
     },
     "LPLI": {
-      "price": 185,
-      "prevClose": 183,
-      "changePct": 1.09,
+      "price": 181,
+      "prevClose": 185,
+      "changePct": -2.16,
       "high52": 486,
       "low52": 167,
       "support": 180,
       "resistance": 189,
-      "avg": 192,
+      "avg": 191,
       "currency": "IDR",
       "name": "PT Star Pacific Tbk"
     },
     "LPPF": {
-      "price": 1665,
+      "price": 1670,
       "prevClose": 1670,
-      "changePct": -0.3,
+      "changePct": 0,
       "high52": 1990,
       "low52": 1420,
       "support": 1615,
@@ -1796,9 +1796,9 @@
       "name": "PT MDS Retailing Tbk"
     },
     "LPPS": {
-      "price": 54,
+      "price": 55,
       "prevClose": 56,
-      "changePct": -3.57,
+      "changePct": -1.79,
       "high52": 129,
       "low52": 48,
       "support": 54,
@@ -1808,9 +1808,9 @@
       "name": "PT Lenox Pasifik Investama Tbk"
     },
     "LSIP": {
-      "price": 1535,
+      "price": 1525,
       "prevClose": 1550,
-      "changePct": -0.97,
+      "changePct": -1.61,
       "high52": 1810,
       "low52": 1030,
       "support": 1520,
@@ -1832,9 +1832,9 @@
       "name": "PT Mahaka Radio Integra Tbk"
     },
     "MAYA": {
-      "price": 158,
+      "price": 159,
       "prevClose": 161,
-      "changePct": -1.86,
+      "changePct": -1.24,
       "high52": 268,
       "low52": 149,
       "support": 158,
@@ -1856,9 +1856,9 @@
       "name": "PT Merdeka Battery Materials Tbk."
     },
     "MDIA": {
-      "price": 63,
+      "price": 62,
       "prevClose": 61,
-      "changePct": 3.28,
+      "changePct": 1.64,
       "high52": 304,
       "low52": 41,
       "support": 60,
@@ -1868,9 +1868,9 @@
       "name": "PT Intermedia Capital Tbk"
     },
     "MDKA": {
-      "price": 2040,
+      "price": 2030,
       "prevClose": 2030,
-      "changePct": 0.49,
+      "changePct": 0,
       "high52": 3960,
       "low52": 1710,
       "support": 1710,
@@ -1880,9 +1880,9 @@
       "name": "PT Merdeka Copper Gold Tbk"
     },
     "MDKI": {
-      "price": 181,
+      "price": 180,
       "prevClose": 180,
-      "changePct": 0.56,
+      "changePct": 0,
       "high52": 246,
       "low52": 161,
       "support": 178,
@@ -1904,9 +1904,9 @@
       "name": "PT Medco Energi Internasional Tbk"
     },
     "MEGA": {
-      "price": 1960,
+      "price": 1940,
       "prevClose": 1940,
-      "changePct": 1.03,
+      "changePct": 0,
       "high52": 3100,
       "low52": 1575,
       "support": 1940,
@@ -1940,21 +1940,21 @@
       "name": "PT Sanurhasta Mitra Tbk"
     },
     "MKPI": {
-      "price": 16800,
+      "price": 16975,
       "prevClose": 16975,
-      "changePct": -1.03,
+      "changePct": 0,
       "high52": 25350,
       "low52": 16225,
-      "support": 16800,
+      "support": 16975,
       "resistance": 19200,
       "avg": 19075,
       "currency": "IDR",
       "name": "PT Metropolitan Kentjana Tbk"
     },
     "MLPL": {
-      "price": 56,
+      "price": 55,
       "prevClose": 55,
-      "changePct": 1.82,
+      "changePct": 0,
       "high52": 177,
       "low52": 51,
       "support": 53,
@@ -1976,9 +1976,9 @@
       "name": "PT Multipolar Technology Tbk"
     },
     "MMLP": {
-      "price": 236,
+      "price": 238,
       "prevClose": 238,
-      "changePct": -0.84,
+      "changePct": 0,
       "high52": 680,
       "low52": 208,
       "support": 218,
@@ -2048,9 +2048,9 @@
       "name": "PT Maha Properti Indonesia Tbk"
     },
     "MSIN": {
-      "price": 100,
+      "price": 98,
       "prevClose": 102,
-      "changePct": -1.96,
+      "changePct": -3.92,
       "high52": 1450,
       "low52": 79,
       "support": 79,
@@ -2072,9 +2072,9 @@
       "name": "PT MNC Sky Vision Tbk"
     },
     "MTDL": {
-      "price": 426,
+      "price": 424,
       "prevClose": 426,
-      "changePct": 0,
+      "changePct": -0.47,
       "high52": 620,
       "low52": 396,
       "support": 404,
@@ -2088,7 +2088,7 @@
       "prevClose": 252,
       "changePct": -1.59,
       "high52": 705,
-      "low52": 248,
+      "low52": 244,
       "support": 248,
       "resistance": 326,
       "avg": 356,
@@ -2120,9 +2120,9 @@
       "name": "PT Metropolitan Land Tbk"
     },
     "MUTU": {
-      "price": 113,
+      "price": 112,
       "prevClose": 111,
-      "changePct": 1.8,
+      "changePct": 0.9,
       "high52": 167,
       "low52": 90,
       "support": 101,
@@ -2132,9 +2132,9 @@
       "name": "PT Mutuagung Lestari Tbk"
     },
     "MYOH": {
-      "price": 1000,
+      "price": 1010,
       "prevClose": 1000,
-      "changePct": 0,
+      "changePct": 1,
       "high52": 1545,
       "low52": 850,
       "support": 970,
@@ -2144,12 +2144,12 @@
       "name": "PT Samindo Resources Tbk"
     },
     "NCKL": {
-      "price": 700,
+      "price": 695,
       "prevClose": 705,
-      "changePct": -0.71,
+      "changePct": -1.42,
       "high52": 1595,
       "low52": 645,
-      "support": 700,
+      "support": 695,
       "resistance": 745,
       "avg": 760,
       "currency": "IDR",
@@ -2180,9 +2180,9 @@
       "name": "PT PAM Mineral Tbk"
     },
     "NIKL": {
-      "price": 149,
+      "price": 148,
       "prevClose": 147,
-      "changePct": 1.36,
+      "changePct": 0.68,
       "high52": 510,
       "low52": 133,
       "support": 140,
@@ -2192,9 +2192,9 @@
       "name": "PT Pelat Timah Nusantara Tbk"
     },
     "NISP": {
-      "price": 1190,
+      "price": 1205,
       "prevClose": 1185,
-      "changePct": 0.42,
+      "changePct": 1.69,
       "high52": 1590,
       "low52": 1045,
       "support": 1135,
@@ -2204,9 +2204,9 @@
       "name": "PT Bank OCBC NISP Tbk"
     },
     "NOBU": {
-      "price": 408,
+      "price": 404,
       "prevClose": 402,
-      "changePct": 1.49,
+      "changePct": 0.5,
       "high52": 745,
       "low52": 352,
       "support": 366,
@@ -2216,9 +2216,9 @@
       "name": "PT Bank Nationalnobu Tbk"
     },
     "NRCA": {
-      "price": 408,
+      "price": 410,
       "prevClose": 400,
-      "changePct": 2,
+      "changePct": 2.5,
       "high52": 2160,
       "low52": 350,
       "support": 400,
@@ -2240,9 +2240,9 @@
       "name": "PT Maharaksa Biru Energi Tbk"
     },
     "PACK": {
-      "price": 322,
+      "price": 324,
       "prevClose": 322,
-      "changePct": 0,
+      "changePct": 0.62,
       "high52": 3280,
       "low52": 143,
       "support": 310,
@@ -2252,9 +2252,9 @@
       "name": "PT Abadi Nusantara Hijau Investama Tbk"
     },
     "PADI": {
-      "price": 30,
+      "price": 29,
       "prevClose": 30,
-      "changePct": 0,
+      "changePct": -3.33,
       "high52": 224,
       "low52": 26,
       "support": 29,
@@ -2264,9 +2264,9 @@
       "name": "PT Minna Padi Investama Sekuritas Tbk"
     },
     "PALM": {
-      "price": 220,
+      "price": 226,
       "prevClose": 226,
-      "changePct": -2.65,
+      "changePct": 0,
       "high52": 496,
       "low52": 202,
       "support": 206,
@@ -2288,9 +2288,9 @@
       "name": "PT Bima Sakti Pertiwi Tbk"
     },
     "PANI": {
-      "price": 3000,
+      "price": 3010,
       "prevClose": 3000,
-      "changePct": 0,
+      "changePct": 0.33,
       "high52": 14136.756,
       "low52": 2970,
       "support": 3000,
@@ -2300,13 +2300,13 @@
       "name": "PT Pantai Indah Kapuk Dua Tbk"
     },
     "PANS": {
-      "price": 1555,
+      "price": 1565,
       "prevClose": 1555,
-      "changePct": 0,
+      "changePct": 0.64,
       "high52": 1890,
       "low52": 1300,
       "support": 1545,
-      "resistance": 1560,
+      "resistance": 1565,
       "avg": 1575,
       "currency": "IDR",
       "name": "PT Panin Sekuritas Tbk"
@@ -2324,9 +2324,9 @@
       "name": "PT Primadaya Plastisindo Tbk"
     },
     "PEHA": {
-      "price": 276,
+      "price": 272,
       "prevClose": 276,
-      "changePct": 0,
+      "changePct": -1.45,
       "high52": 460,
       "low52": 206,
       "support": 268,
@@ -2336,12 +2336,12 @@
       "name": "PT Phapros Tbk"
     },
     "PEVE": {
-      "price": 306,
+      "price": 314,
       "prevClose": 312,
-      "changePct": -1.92,
+      "changePct": 0.64,
       "high52": 670,
       "low52": 254,
-      "support": 306,
+      "support": 308,
       "resistance": 330,
       "avg": 330,
       "currency": "IDR",
@@ -2408,21 +2408,21 @@
       "name": "PT Bank Panin Dubai Syariah Tbk"
     },
     "PNIN": {
-      "price": 610,
+      "price": 585,
       "prevClose": 595,
-      "changePct": 2.52,
+      "changePct": -1.68,
       "high52": 890,
       "low52": 530,
       "support": 555,
       "resistance": 610,
-      "avg": 600,
+      "avg": 595,
       "currency": "IDR",
       "name": "PT Paninvest Tbk"
     },
     "PNLF": {
-      "price": 166,
+      "price": 165,
       "prevClose": 165,
-      "changePct": 0.61,
+      "changePct": 0,
       "high52": 334,
       "low52": 150,
       "support": 156,
@@ -2444,9 +2444,9 @@
       "name": "PT PP Presisi Tbk"
     },
     "PPRO": {
-      "price": 14,
+      "price": 13,
       "prevClose": 12,
-      "changePct": 16.67,
+      "changePct": 8.33,
       "high52": 40,
       "low52": 10,
       "support": 12,
@@ -2456,9 +2456,9 @@
       "name": "PT Pembangunan Perumahan Properti Tbk"
     },
     "PSKT": {
-      "price": 230,
+      "price": 228,
       "prevClose": 224,
-      "changePct": 2.68,
+      "changePct": 1.79,
       "high52": 438,
       "low52": 141,
       "support": 204,
@@ -2492,9 +2492,9 @@
       "name": "PT PP (Persero) Tbk"
     },
     "PTRO": {
-      "price": 2360,
+      "price": 2340,
       "prevClose": 2310,
-      "changePct": 2.16,
+      "changePct": 1.3,
       "high52": 13000,
       "low52": 1915,
       "support": 2190,
@@ -2504,9 +2504,9 @@
       "name": "PT Petrosea Tbk"
     },
     "PWON": {
-      "price": 312,
+      "price": 310,
       "prevClose": 310,
-      "changePct": 0.65,
+      "changePct": 0,
       "high52": 440,
       "low52": 236,
       "support": 264,
@@ -2528,9 +2528,9 @@
       "name": "PT Tripar Multivision Plus Tbk"
     },
     "RAJA": {
-      "price": 484,
+      "price": 486,
       "prevClose": 468,
-      "changePct": 3.42,
+      "changePct": 3.85,
       "high52": 1695,
       "low52": 360,
       "support": 410,
@@ -2552,9 +2552,9 @@
       "name": "PT Ramayana Lestari Sentosa Tbk"
     },
     "RANC": {
-      "price": 494,
+      "price": 500,
       "prevClose": 510,
-      "changePct": -3.14,
+      "changePct": -1.96,
       "high52": 1035,
       "low52": 460,
       "support": 482,
@@ -2576,9 +2576,9 @@
       "name": "PT Raharja Energi Cepu Tbk"
     },
     "RISE": {
-      "price": 476,
+      "price": 470,
       "prevClose": 460,
-      "changePct": 3.48,
+      "changePct": 2.17,
       "high52": 7850,
       "low52": 448,
       "support": 460,
@@ -2588,21 +2588,21 @@
       "name": "PT Jaya Sukses Makmur Sentosa Tbk"
     },
     "ROTI": {
-      "price": 396,
+      "price": 398,
       "prevClose": 400,
-      "changePct": -1,
+      "changePct": -0.5,
       "high52": 815,
       "low52": 390,
-      "support": 396,
+      "support": 398,
       "resistance": 492,
       "avg": 488,
       "currency": "IDR",
       "name": "PT Nippon Indosari Corpindo Tbk"
     },
     "RSGK": {
-      "price": 930,
-      "prevClose": 965,
-      "changePct": -3.63,
+      "price": 955,
+      "prevClose": 930,
+      "changePct": 2.69,
       "high52": 1560,
       "low52": 610,
       "support": 930,
@@ -2612,9 +2612,9 @@
       "name": "PT Kedoya Adyaraya Tbk"
     },
     "SAME": {
-      "price": 226,
+      "price": 222,
       "prevClose": 224,
-      "changePct": 0.89,
+      "changePct": -0.89,
       "high52": 444,
       "low52": 210,
       "support": 216,
@@ -2636,9 +2636,9 @@
       "name": "PT Surya Citra Media Tbk"
     },
     "SILO": {
-      "price": 1625,
+      "price": 1610,
       "prevClose": 1655,
-      "changePct": -1.81,
+      "changePct": -2.72,
       "high52": 2880,
       "low52": 1475,
       "support": 1480,
@@ -2648,9 +2648,9 @@
       "name": "PT Siloam International Hospitals Tbk"
     },
     "SIMP": {
-      "price": 545,
+      "price": 550,
       "prevClose": 540,
-      "changePct": 0.93,
+      "changePct": 1.85,
       "high52": 930,
       "low52": 456,
       "support": 540,
@@ -2660,9 +2660,9 @@
       "name": "PT Salim Ivomas Pratama Tbk"
     },
     "SINI": {
-      "price": 9475,
+      "price": 9425,
       "prevClose": 9425,
-      "changePct": 0.53,
+      "changePct": 0,
       "high52": 19200,
       "low52": 5500,
       "support": 8425,
@@ -2672,12 +2672,12 @@
       "name": "PT Singaraja Putra Tbk"
     },
     "SMAR": {
-      "price": 5825,
+      "price": 5775,
       "prevClose": 5800,
-      "changePct": 0.43,
+      "changePct": -0.43,
       "high52": 9850,
       "low52": 4000,
-      "support": 5800,
+      "support": 5775,
       "resistance": 7525,
       "avg": 6925,
       "currency": "IDR",
@@ -2708,12 +2708,12 @@
       "name": "PT Solusi Bangun Indonesia Tbk"
     },
     "SMDM": {
-      "price": 372,
+      "price": 370,
       "prevClose": 392,
-      "changePct": -5.1,
+      "changePct": -5.61,
       "high52": 890,
       "low52": 346,
-      "support": 372,
+      "support": 370,
       "resistance": 418,
       "avg": 420,
       "currency": "IDR",
@@ -2744,14 +2744,14 @@
       "name": "PT Sinar Mas Multiartha Tbk"
     },
     "SRTG": {
-      "price": 1690,
+      "price": 1675,
       "prevClose": 1695,
-      "changePct": -0.29,
+      "changePct": -1.18,
       "high52": 2040,
       "low52": 1235,
       "support": 1595,
       "resistance": 1770,
-      "avg": 1680,
+      "avg": 1675,
       "currency": "IDR",
       "name": "PT Saratoga Investama Sedaya Tbk"
     },
@@ -2768,9 +2768,9 @@
       "name": "PT Surya Semesta Internusa Tbk"
     },
     "STRK": {
-      "price": 89,
+      "price": 88,
       "prevClose": 86,
-      "changePct": 3.49,
+      "changePct": 2.33,
       "high52": 234,
       "low52": 40,
       "support": 85,
@@ -2780,13 +2780,13 @@
       "name": "PT Lovina Beach Brewery Tbk"
     },
     "SUPA": {
-      "price": 452,
+      "price": 446,
       "prevClose": 450,
-      "changePct": 0.44,
+      "changePct": -0.89,
       "high52": 1350,
       "low52": 296,
       "support": 316,
-      "resistance": 452,
+      "resistance": 450,
       "avg": 386,
       "currency": "IDR",
       "name": "PT Super Bank Indonesia Tbk"
@@ -2804,9 +2804,9 @@
       "name": "PT Solusi Tunas Pratama Tbk"
     },
     "TAPG": {
-      "price": 1715,
+      "price": 1735,
       "prevClose": 1745,
-      "changePct": -1.72,
+      "changePct": -0.57,
       "high52": 2480,
       "low52": 1255,
       "support": 1680,
@@ -2816,9 +2816,9 @@
       "name": "PT Triputra Agro Persada Tbk"
     },
     "TBIG": {
-      "price": 1400,
+      "price": 1375,
       "prevClose": 1415,
-      "changePct": -1.06,
+      "changePct": -2.83,
       "high52": 2950,
       "low52": 950,
       "support": 1085,
@@ -2828,9 +2828,9 @@
       "name": "PT Tower Bersama Infrastructure Tbk"
     },
     "TEBE": {
-      "price": 1690,
+      "price": 1685,
       "prevClose": 1665,
-      "changePct": 1.5,
+      "changePct": 1.2,
       "high52": 3100,
       "low52": 760,
       "support": 1355,
@@ -2840,9 +2840,9 @@
       "name": "PT Dana Brata Luhur Tbk"
     },
     "TINS": {
-      "price": 3250,
+      "price": 3230,
       "prevClose": 3230,
-      "changePct": 0.62,
+      "changePct": 0,
       "high52": 5000,
       "low52": 2650,
       "support": 2840,
@@ -2864,21 +2864,21 @@
       "name": "PT Tirta Mahakam Resources Tbk"
     },
     "TKIM": {
-      "price": 5325,
+      "price": 5275,
       "prevClose": 5300,
-      "changePct": 0.47,
+      "changePct": -0.47,
       "high52": 11300,
       "low52": 4400,
-      "support": 5300,
+      "support": 5275,
       "resistance": 6350,
       "avg": 6275,
       "currency": "IDR",
       "name": "PT Pabrik Kertas Tjiwi Kimia Tbk"
     },
     "TLKM": {
-      "price": 2100,
+      "price": 2090,
       "prevClose": 2080,
-      "changePct": 0.96,
+      "changePct": 0.48,
       "high52": 3990,
       "low52": 1770,
       "support": 2010,
@@ -2888,9 +2888,9 @@
       "name": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk"
     },
     "TOBA": {
-      "price": 414,
+      "price": 408,
       "prevClose": 404,
-      "changePct": 2.48,
+      "changePct": 0.99,
       "high52": 975,
       "low52": 294,
       "support": 330,
@@ -2900,9 +2900,9 @@
       "name": "PT TBS Energi Utama Tbk"
     },
     "TOWR": {
-      "price": 370,
+      "price": 368,
       "prevClose": 372,
-      "changePct": -0.54,
+      "changePct": -1.08,
       "high52": 650,
       "low52": 310,
       "support": 366,
@@ -2912,9 +2912,9 @@
       "name": "PT Sarana Menara Nusantara Tbk."
     },
     "TPIA": {
-      "price": 1345,
+      "price": 1340,
       "prevClose": 1320,
-      "changePct": 1.89,
+      "changePct": 1.52,
       "high52": 7650,
       "low52": 1080,
       "support": 1155,
@@ -2924,21 +2924,21 @@
       "name": "PT Chandra Asri Pacific Tbk"
     },
     "TRIM": {
-      "price": 585,
+      "price": 590,
       "prevClose": 595,
-      "changePct": -1.68,
+      "changePct": -0.84,
       "high52": 930,
       "low52": 452,
-      "support": 585,
+      "support": 590,
       "resistance": 695,
       "avg": 660,
       "currency": "IDR",
       "name": "PT Trimegah Sekuritas Indonesia Tbk"
     },
     "TRIN": {
-      "price": 163,
+      "price": 162,
       "prevClose": 165,
-      "changePct": -1.21,
+      "changePct": -1.82,
       "high52": 1975,
       "low52": 74,
       "support": 79,
@@ -2960,9 +2960,9 @@
       "name": "PT Triniti Dinamik Tbk"
     },
     "TUGU": {
-      "price": 1200,
+      "price": 1215,
       "prevClose": 1195,
-      "changePct": 0.42,
+      "changePct": 1.67,
       "high52": 1705,
       "low52": 1000,
       "support": 1165,
@@ -2972,9 +2972,9 @@
       "name": "PT Asuransi Tugu Pratama Indonesia Tbk"
     },
     "UANG": {
-      "price": 2090,
+      "price": 2070,
       "prevClose": 2070,
-      "changePct": 0.97,
+      "changePct": 0,
       "high52": 7500,
       "low52": 1470,
       "support": 1980,
@@ -2984,9 +2984,9 @@
       "name": "PT Pakuan Tbk"
     },
     "UCID": {
-      "price": 376,
+      "price": 378,
       "prevClose": 376,
-      "changePct": 0,
+      "changePct": 0.53,
       "high52": 560,
       "low52": 354,
       "support": 376,
@@ -2996,21 +2996,21 @@
       "name": "PT Uni-Charm Indonesia Tbk"
     },
     "UNIC": {
-      "price": 13975,
+      "price": 14000,
       "prevClose": 13975,
-      "changePct": 0,
+      "changePct": 0.18,
       "high52": 16100,
       "low52": 8925,
       "support": 13850,
       "resistance": 14050,
-      "avg": 14275,
+      "avg": 14250,
       "currency": "IDR",
       "name": "PT Unggul Indah Cahaya Tbk"
     },
     "UNSP": {
-      "price": 218,
+      "price": 220,
       "prevClose": 212,
-      "changePct": 2.83,
+      "changePct": 3.77,
       "high52": 620,
       "low52": 186,
       "support": 204,
@@ -3020,9 +3020,9 @@
       "name": "PT Bakrie Sumatera Plantations Tbk"
     },
     "UNTR": {
-      "price": 24550,
+      "price": 24725,
       "prevClose": 24375,
-      "changePct": 0.72,
+      "changePct": 1.44,
       "high52": 32825,
       "low52": 20125,
       "support": 23100,
@@ -3032,9 +3032,9 @@
       "name": "PT United Tractors Tbk"
     },
     "VISI": {
-      "price": 550,
+      "price": 545,
       "prevClose": 560,
-      "changePct": -1.79,
+      "changePct": -2.68,
       "high52": 1470,
       "low52": 187,
       "support": 494,
@@ -3056,9 +3056,9 @@
       "name": "PT Visi Media Asia Tbk"
     },
     "VKTR": {
-      "price": 304,
+      "price": 302,
       "prevClose": 292,
-      "changePct": 4.11,
+      "changePct": 3.42,
       "high52": 1340,
       "low52": 226,
       "support": 256,
@@ -3068,21 +3068,21 @@
       "name": "PT VKTR Teknologi Mobilitas Tbk"
     },
     "VOKS": {
-      "price": 615,
+      "price": 650,
       "prevClose": 575,
-      "changePct": 6.96,
+      "changePct": 13.04,
       "high52": 675,
       "low52": 182,
       "support": 200,
-      "resistance": 615,
+      "resistance": 650,
       "avg": 296,
       "currency": "IDR",
       "name": "PT Voksel Electric Tbk"
     },
     "VRNA": {
-      "price": 67,
+      "price": 69,
       "prevClose": 67,
-      "changePct": 0,
+      "changePct": 2.99,
       "high52": 125,
       "low52": 63,
       "support": 66,
@@ -3128,14 +3128,14 @@
       "name": "PT Wahana Ottomitra Multiartha Tbk"
     },
     "WOOD": {
-      "price": 155,
+      "price": 156,
       "prevClose": 154,
-      "changePct": 0.65,
+      "changePct": 1.3,
       "high52": 422,
       "low52": 134,
       "support": 142,
       "resistance": 159,
-      "avg": 159,
+      "avg": 160,
       "currency": "IDR",
       "name": "PT Integra Indocabinet Tbk"
     },
@@ -3176,9 +3176,9 @@
       "name": "PT Dosni Roha Indonesia Tbk"
     },
     "ZONE": {
-      "price": 610,
-      "prevClose": 615,
-      "changePct": -0.81,
+      "price": 595,
+      "prevClose": 610,
+      "changePct": -2.46,
       "high52": 1000,
       "low52": 308,
       "support": 595,
