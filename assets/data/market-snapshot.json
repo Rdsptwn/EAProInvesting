@@ -1,9 +1,9 @@
 {
   "meta": {
     "source": "Yahoo Finance",
-    "built": "2026-12-08T23:01:36.850Z",
+    "built": "2026-12-09T00:01:24.230Z",
     "tz": "WIB",
-    "tickerCount": 263
+    "tickerCount": 262
   },
   "ihsg": {
     "price": 5352.62,
@@ -23,9 +23,9 @@
     "changePct": -0.37,
     "high52": 18446,
     "low52": 16438.2,
-    "support": 17850,
+    "support": 18025,
     "resistance": 18400,
-    "avg": 18200,
+    "avg": 18275,
     "currency": "IDR",
     "name": "USD/IDR"
   },
@@ -1062,18 +1062,6 @@
       "avg": 139,
       "currency": "IDR",
       "name": "PT Electronic City Indonesia Tbk"
-    },
-    "EDGE": {
-      "price": 4790,
-      "prevClose": 4790,
-      "changePct": 0,
-      "high52": 5775,
-      "low52": 4230,
-      "support": 4790,
-      "resistance": 4790,
-      "avg": 4790,
-      "currency": "IDR",
-      "name": "PT Indointernet Tbk."
     },
     "ELSA": {
       "price": 615,
