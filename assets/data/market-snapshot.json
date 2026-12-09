@@ -1,9 +1,9 @@
 {
   "meta": {
     "source": "Yahoo Finance",
-    "built": "2026-12-09T12:03:53.629Z",
+    "built": "2026-12-09T13:01:27.177Z",
     "tz": "WIB",
-    "tickerCount": 261
+    "tickerCount": 262
   },
   "ihsg": {
     "price": 5262.6,
@@ -31,6 +31,18 @@
   },
   "id10y": null,
   "quotes": {
+    "AADI": {
+      "price": 9100,
+      "prevClose": 9425,
+      "changePct": -3.45,
+      "high52": 12925,
+      "low52": 6750,
+      "support": 9100,
+      "resistance": 10850,
+      "avg": 10725,
+      "currency": "IDR",
+      "name": "PT Adaro Andalan Indonesia Tbk"
+    },
     "AALI": {
       "price": 9275,
       "prevClose": 9450,
