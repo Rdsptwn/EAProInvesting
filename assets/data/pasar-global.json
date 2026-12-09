@@ -15,7 +15,7 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-12-09T21:03:41.905Z",
+  "builtAt": "2026-12-09T22:03:22.049Z",
   "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
@@ -800,7 +800,7 @@
    "country": "South Africa",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 1.9,
+   "cagr": 1.8,
    "aum": "$410 M",
    "expense": 0.74,
    "risk": "Tinggi",
@@ -838,7 +838,7 @@
    "country": "Chile",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": -0.6,
+   "cagr": -0.5,
    "aum": "$320 M",
    "expense": 0.58,
    "risk": "Tinggi",
@@ -875,7 +875,7 @@
    "country": "Peru",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 9.1,
+   "cagr": 9.2,
    "aum": "$110 M",
    "expense": 0.58,
    "risk": "Tinggi",
@@ -1043,7 +1043,7 @@
    "country": "Argentina",
    "tier": "Standalone",
    "assetClass": "ETF",
-   "cagr": 11.7,
+   "cagr": 11.6,
    "aum": "$120 M",
    "expense": 0.59,
    "risk": "Ekstrem",
@@ -1524,7 +1524,7 @@
    "country": "Vietnam",
    "tier": "Frontier",
    "assetClass": "ETF",
-   "cagr": -1.8,
+   "cagr": -1.9,
    "aum": "$110 M",
    "expense": 0.5,
    "risk": "Sangat Tinggi",
@@ -2326,7 +2326,7 @@
    "country": "Denmark",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.5,
+   "cagr": 8.6,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -2345,7 +2345,7 @@
    "country": "Finland",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 4,
+   "cagr": 3.9,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3504,7 +3504,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 7.3,
+   "cagr": 7.2,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -6696,7 +6696,7 @@
     },
     {
      "year": 2026,
-     "return": 28.2
+     "return": 28.3
     }
    ]
   },
@@ -6748,7 +6748,7 @@
     },
     {
      "year": 2026,
-     "return": 37.6
+     "return": 37.5
     }
    ]
   },
@@ -6800,7 +6800,7 @@
     },
     {
      "year": 2026,
-     "return": 7.9
+     "return": 7.8
     }
    ]
   },
