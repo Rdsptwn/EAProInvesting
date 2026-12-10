@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Yahoo Finance",
-    "built": "2026-12-10T00:01:32.370Z",
+    "built": "2026-12-10T01:01:36.459Z",
     "tz": "WIB",
     "tickerCount": 262
   },
@@ -19,13 +19,13 @@
   },
   "usdIdr": {
     "price": 18288,
-    "prevClose": 18381.1,
-    "changePct": -0.51,
+    "prevClose": 18379,
+    "changePct": -0.5,
     "high52": 18446,
     "low52": 16438.2,
     "support": 18025,
     "resistance": 18375,
-    "avg": 18250,
+    "avg": 18300,
     "currency": "IDR",
     "name": "USD/IDR"
   },
