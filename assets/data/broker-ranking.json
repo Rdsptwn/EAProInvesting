@@ -1,624 +1,624 @@
 {
- "asOf": "2026-12-08",
- "builtAt": "2026-12-08T21:34:55.714Z",
- "session": "dicek 04.34 WIB",
+ "asOf": "2026-12-09",
+ "builtAt": "2026-12-10T00:21:36.726Z",
+ "session": "dicek 07.21 WIB",
  "source": "BEI (idx.id)",
  "rows": [
   [
-   "CC",
-   "MANDIRI SEKURITAS",
-   1560172718200,
-   3274396800,
-   197376
-  ],
-  [
    "XL",
    "Stockbit Sekuritas Digital",
-   1378435391764,
-   6914699524,
-   594369
+   1528591638280,
+   8600661176,
+   787635
+  ],
+  [
+   "CC",
+   "MANDIRI SEKURITAS",
+   1193126102000,
+   3286141000,
+   203806
   ],
   [
    "AK",
    "UBS Sekuritas Indonesia",
-   1028334106820,
-   1790506786,
-   130454
-  ],
-  [
-   "YU",
-   "CGS International Sekuritas Indonesia",
-   701507319076,
-   751492456,
-   53215
+   1030511572778,
+   2230477374,
+   133713
   ],
   [
    "ZP",
    "Maybank Sekuritas Indonesia",
-   646994381612,
-   773176252,
-   59090
+   780596832886,
+   1831520114,
+   80583
   ],
   [
    "BK",
    "J.P. Morgan Sekuritas Indonesia",
-   629845491410,
-   529385174,
-   47899
+   648434200088,
+   547504122,
+   51150
   ],
   [
    "YP",
    "Mirae Asset Sekuritas Indonesia",
-   553475634900,
-   2060765300,
-   136926
+   616880350500,
+   2379451800,
+   165753
   ],
   [
-   "KZ",
-   "CLSA Sekuritas Indonesia",
-   471005991800,
-   168455700,
-   21091
-  ],
-  [
-   "XC",
-   "Ajaib Sekuritas Asia",
-   464965114600,
-   1553485200,
-   130654
-  ],
-  [
-   "DH",
-   "SINARMAS SEKURITAS",
-   377395020996,
-   161491564,
-   14973
-  ],
-  [
-   "CP",
-   "KB Valbury Sekuritas",
-   367873866100,
-   1596428478,
-   58608
-  ],
-  [
-   "PD",
-   "Indo Premier Sekuritas",
-   348432990400,
-   1016390400,
-   83471
-  ],
-  [
-   "NI",
-   "BNI Sekuritas",
-   306267309600,
-   1219917300,
-   41333
-  ],
-  [
-   "MG",
-   "Semesta Indovest Sekuritas",
-   289965955700,
-   1465950200,
-   38092
-  ],
-  [
-   "SQ",
-   "BCA Sekuritas",
-   287796286250,
-   578242434,
-   34937
-  ],
-  [
-   "AZ",
-   "Sucor Sekuritas",
-   227748926030,
-   640816044,
-   20278
-  ],
-  [
-   "LG",
-   "Trimegah Sekuritas Indonesia Tbk.",
-   220356752720,
-   421658480,
-   11714
-  ],
-  [
-   "HD",
-   "KGI Sekuritas Indonesia",
-   192161698300,
-   961016000,
-   26746
-  ],
-  [
-   "OD",
-   "BRI Danareksa Sekuritas",
-   191515255500,
-   671469000,
-   40011
-  ],
-  [
-   "BB",
-   "Verdhana Sekuritas Indonesia",
-   173554732600,
-   94503600,
-   15683
-  ],
-  [
-   "XA",
-   "NH Korindo Sekuritas Indonesia",
-   152696098400,
-   371273900,
-   20960
-  ],
-  [
-   "BQ",
-   "Korea Investment and Sekuritas Indonesia",
-   142070511700,
-   824872200,
-   39554
+   "YU",
+   "CGS International Sekuritas Indonesia",
+   555812166010,
+   2745643938,
+   60846
   ],
   [
    "RX",
    "Macquarie Sekuritas Indonesia",
-   129729250100,
-   63152358,
-   9006
+   546497253404,
+   347216962,
+   17050
+  ],
+  [
+   "XC",
+   "Ajaib Sekuritas Asia",
+   457893236900,
+   1773134900,
+   212429
+  ],
+  [
+   "CP",
+   "KB Valbury Sekuritas",
+   412954336300,
+   2059083700,
+   73828
+  ],
+  [
+   "BB",
+   "Verdhana Sekuritas Indonesia",
+   393675047450,
+   190260070,
+   31691
+  ],
+  [
+   "PD",
+   "Indo Premier Sekuritas",
+   371126379100,
+   1076975400,
+   95549
+  ],
+  [
+   "MG",
+   "Semesta Indovest Sekuritas",
+   354819616900,
+   2133577200,
+   77604
+  ],
+  [
+   "SQ",
+   "BCA Sekuritas",
+   337889542470,
+   749836782,
+   41455
+  ],
+  [
+   "NI",
+   "BNI Sekuritas",
+   334506932000,
+   668841600,
+   47350
+  ],
+  [
+   "AZ",
+   "Sucor Sekuritas",
+   273172674500,
+   885873772,
+   30787
+  ],
+  [
+   "OD",
+   "BRI Danareksa Sekuritas",
+   265916120000,
+   885659000,
+   40910
+  ],
+  [
+   "DH",
+   "SINARMAS SEKURITAS",
+   253485826584,
+   317507626,
+   13656
+  ],
+  [
+   "KZ",
+   "CLSA Sekuritas Indonesia",
+   213628879600,
+   85060000,
+   16381
+  ],
+  [
+   "HD",
+   "KGI Sekuritas Indonesia",
+   177597195000,
+   629859100,
+   25348
+  ],
+  [
+   "LG",
+   "Trimegah Sekuritas Indonesia Tbk.",
+   172242800000,
+   265098900,
+   19506
   ],
   [
    "KK",
    "Phillip Sekuritas Indonesia",
-   129532216500,
-   500032000,
-   40862
-  ],
-  [
-   "GR",
-   "PANIN SEKURITAS Tbk.",
-   128977589000,
-   390908600,
-   17201
+   138759882500,
+   788023900,
+   40546
   ],
   [
    "TP",
    "OCBC Sekuritas Indonesia",
-   121145360400,
-   339033600,
-   12676
+   134954650300,
+   322537500,
+   13636
   ],
   [
-   "IF",
-   "SAMUEL SEKURITAS INDONESIA",
-   105193681600,
-   313586000,
-   3393
+   "GR",
+   "PANIN SEKURITAS Tbk.",
+   125914770900,
+   387441600,
+   19143
   ],
   [
-   "AG",
-   "Kiwoom Sekuritas Indonesia",
-   88433353300,
-   136600700,
-   11647
-  ],
-  [
-   "YB",
-   "Yakin Bertumbuh Sekuritas",
-   87662484100,
-   369887800,
-   17622
-  ],
-  [
-   "DR",
-   "RHB Sekuritas Indonesia",
-   85905002100,
-   211427400,
-   14271
-  ],
-  [
-   "YJ",
-   "Lotus Andalan Sekuritas",
-   62705677700,
-   240677100,
-   6348
-  ],
-  [
-   "BR",
-   "Trust Sekuritas",
-   59870905500,
-   143830200,
-   3677
-  ],
-  [
-   "EP",
-   "MNC Sekuritas",
-   52324761900,
-   181202100,
-   12552
-  ],
-  [
-   "AI",
-   "Kay Hian Sekuritas",
-   48812436000,
-   143752000,
-   5693
-  ],
-  [
-   "HP",
-   "Henan Putihrai Sekuritas",
-   47773223100,
-   165180100,
-   5043
-  ],
-  [
-   "AP",
-   "Pacific Sekuritas Indonesia",
-   44546550000,
-   136071000,
-   14
+   "BQ",
+   "Korea Investment and Sekuritas Indonesia",
+   125812628700,
+   679171400,
+   43564
   ],
   [
    "KI",
    "Ciptadana Sekuritas Asia",
-   42704172600,
-   110468000,
-   6985
+   124390659400,
+   415102200,
+   9879
   ],
   [
-   "DX",
-   "Bahana Sekuritas",
-   33889412300,
-   51088000,
-   3778
+   "XA",
+   "NH Korindo Sekuritas Indonesia",
+   107048493800,
+   369048400,
+   22113
   ],
   [
-   "PO",
-   "Pilarmas Investindo Sekuritas",
-   32017987200,
-   76539200,
-   2294
+   "YB",
+   "Yakin Bertumbuh Sekuritas",
+   90767273100,
+   854242900,
+   19014
   ],
   [
-   "RB",
-   "Ina Sekuritas Indonesia",
-   28806310000,
-   33554124,
-   419
+   "HP",
+   "Henan Putihrai Sekuritas",
+   90754399100,
+   112013300,
+   5977
   ],
   [
-   "IH",
-   "Indo Harvest Sekuritas",
-   28789693600,
-   75176700,
-   3348
+   "DR",
+   "RHB Sekuritas Indonesia",
+   83770807000,
+   331833200,
+   15179
   ],
   [
-   "RO",
-   "Pluang Maju Sekuritas",
-   27223488000,
-   53144600,
-   5511
+   "AI",
+   "Kay Hian Sekuritas",
+   78120948500,
+   232875300,
+   7009
   ],
   [
-   "CD",
-   "Mega Capital Sekuritas",
-   26083317484,
-   196621932,
-   2064
+   "IF",
+   "SAMUEL SEKURITAS INDONESIA",
+   75527304400,
+   285245900,
+   5163
   ],
   [
-   "FZ",
-   "Waterfront Sekuritas Indonesia",
-   24656572500,
-   261050800,
-   6257
+   "BR",
+   "Trust Sekuritas",
+   71327709900,
+   220979300,
+   3420
   ],
   [
-   "PC",
-   "FAC Sekuritas Indonesia",
-   24414511100,
-   72434500,
-   3995
-  ],
-  [
-   "AT",
-   "Phintraco Sekuritas",
-   23890481000,
-   96180000,
-   6965
+   "YJ",
+   "Lotus Andalan Sekuritas",
+   50532312100,
+   185783600,
+   6167
   ],
   [
    "AO",
    "ERDIKHA ELIT SEKURITAS",
-   23774492800,
-   84259200,
-   5678
+   40919329500,
+   294010000,
+   7079
   ],
   [
-   "IC",
-   "Integrity Capital Sekuritas",
-   22359381800,
-   21248500,
-   1398
+   "EP",
+   "MNC Sekuritas",
+   40903395900,
+   249339200,
+   14265
+  ],
+  [
+   "AP",
+   "Pacific Sekuritas Indonesia",
+   38187207496,
+   105722968,
+   17
+  ],
+  [
+   "AG",
+   "Kiwoom Sekuritas Indonesia",
+   38104607500,
+   135489300,
+   8116
+  ],
+  [
+   "CD",
+   "Mega Capital Sekuritas",
+   30963778080,
+   48401488,
+   1653
+  ],
+  [
+   "FZ",
+   "Waterfront Sekuritas Indonesia",
+   29086902600,
+   277937700,
+   5293
   ],
   [
    "IN",
    "INVESTINDO NUSANTARA SEKURITA",
-   22299809900,
-   95439200,
-   2493
+   29037605600,
+   127537700,
+   2790
   ],
   [
-   "FS",
-   "Yuanta Sekuritas Indonesia",
-   22245951000,
-   66097800,
-   2573
+   "AT",
+   "Phintraco Sekuritas",
+   26141941800,
+   119164100,
+   7348
   ],
   [
-   "II",
-   "Danatama Makmur Sekuritas",
-   16347859700,
-   156518700,
-   1139
+   "RO",
+   "Pluang Maju Sekuritas",
+   25022667200,
+   85817800,
+   6888
   ],
   [
-   "SS",
-   "Supra Sekuritas Indonesia",
-   15936602000,
-   82074000,
-   1027
+   "PO",
+   "Pilarmas Investindo Sekuritas",
+   24583543000,
+   53937800,
+   2604
+  ],
+  [
+   "IH",
+   "Indo Harvest Sekuritas",
+   22497601000,
+   73440600,
+   2380
+  ],
+  [
+   "DX",
+   "Bahana Sekuritas",
+   21001851700,
+   31200400,
+   3050
   ],
   [
    "LS",
    "Reliance Sekuritas Indonesia Tbk.",
-   15652617300,
-   51289000,
-   2193
-  ],
-  [
-   "IU",
-   "Indo Capital Sekuritas",
-   12164487600,
-   144458700,
-   2675
-  ],
-  [
-   "SH",
-   "Artha Sekuritas Indonesia",
-   10575559000,
-   68902300,
-   1270
+   19060654200,
+   82518200,
+   2678
   ],
   [
    "DP",
    "DBS Vickers Sekuritas Indonesia",
-   9976441800,
-   61763000,
-   1058
+   18725651800,
+   233142200,
+   2525
   ],
   [
-   "RF",
-   "Buana Capital Sekuritas",
-   9446488000,
-   22337900,
-   427
+   "PC",
+   "FAC Sekuritas Indonesia",
+   18509200000,
+   88074600,
+   2686
   ],
   [
-   "MU",
-   "Minna Padi Investama Sekuritas",
-   9262941500,
-   89723800,
-   4989
+   "IU",
+   "Indo Capital Sekuritas",
+   14673743300,
+   166777300,
+   2191
   ],
   [
-   "DU",
-   "KAF Sekuritas Indonesia",
-   8978144200,
-   51898400,
-   2115
+   "FS",
+   "Yuanta Sekuritas Indonesia",
+   14353583000,
+   49029900,
+   2109
   ],
   [
    "PG",
    "Panca Global Sekuritas",
-   8496780400,
-   40026200,
-   1181
-  ],
-  [
-   "ZR",
-   "Bumiputera Sekuritas",
-   7589038100,
-   10856200,
-   497
-  ],
-  [
-   "RG",
-   "Profindo Sekuritas Indonesia",
-   7554509600,
-   10362400,
-   472
-  ],
-  [
-   "AR",
-   "Binaartha Sekuritas",
-   6530608700,
-   16889900,
-   487
-  ],
-  [
-   "QA",
-   "Tuntun Sekuritas Indonesia",
-   6062767000,
-   54351400,
-   3452
+   13953949000,
+   40975400,
+   1328
   ],
   [
    "EL",
    "Evergreen Sekuritas Indonesia",
-   5424928000,
-   12928400,
+   13019886200,
+   33178200,
+   607
+  ],
+  [
+   "MU",
+   "Minna Padi Investama Sekuritas",
+   12740926800,
+   158414800,
+   3006
+  ],
+  [
+   "RB",
+   "Ina Sekuritas Indonesia",
+   12728475600,
+   171509500,
+   628
+  ],
+  [
+   "RG",
+   "Profindo Sekuritas Indonesia",
+   11625870700,
+   52136900,
+   892
+  ],
+  [
+   "DU",
+   "KAF Sekuritas Indonesia",
+   11562590200,
+   81679300,
+   4113
+  ],
+  [
+   "ZR",
+   "Bumiputera Sekuritas",
+   10329565800,
+   19561600,
+   751
+  ],
+  [
+   "SS",
+   "Supra Sekuritas Indonesia",
+   9671996000,
+   82722400,
+   489
+  ],
+  [
+   "SH",
+   "Artha Sekuritas Indonesia",
+   9476050100,
+   116391000,
+   1576
+  ],
+  [
+   "AR",
+   "Binaartha Sekuritas",
+   7677729600,
+   74452700,
    650
   ],
   [
    "ID",
    "Anugerah Sekuritas Indonesia",
-   4997109600,
-   30801100,
-   877
+   7638688700,
+   62506000,
+   970
+  ],
+  [
+   "QA",
+   "Tuntun Sekuritas Indonesia",
+   6206869600,
+   43897500,
+   3535
+  ],
+  [
+   "II",
+   "Danatama Makmur Sekuritas",
+   5487037600,
+   27282400,
+   399
   ],
   [
    "SF",
    "Surya Fajar Sekuritas",
-   4966699100,
-   77110900,
-   2240
-  ],
-  [
-   "AH",
-   "Shinhan Sekuritas Indonesia",
-   4342734400,
-   30373800,
-   53
+   5159464200,
+   89783900,
+   2813
   ],
   [
    "ES",
    "EKOKAPITAL SEKURITAS",
-   4303722400,
-   15319000,
-   521
-  ],
-  [
-   "MI",
-   "Victoria Sekuritas Indonesia",
-   3244717700,
-   11221400,
-   333
-  ],
-  [
-   "SA",
-   "Elit Sukses Sekuritas",
-   3074181700,
-   26518500,
-   737
-  ],
-  [
-   "TS",
-   "Dwidana Sakti Sekuritas",
-   3005415000,
-   13589000,
-   149
-  ],
-  [
-   "GA",
-   "BNC Sekuritas Indonesia",
-   2622979500,
-   22491800,
-   361
+   5048112700,
+   10378100,
+   607
   ],
   [
    "PI",
    "Magenta Kapital Sekuritas Indonesia",
-   1985098700,
-   29082500,
-   763
+   5007587100,
+   56845800,
+   1245
   ],
   [
-   "AD",
-   "Sukadana Prima Sekuritas",
-   1934893500,
-   9633800,
-   116
+   "SA",
+   "Elit Sukses Sekuritas",
+   4221041100,
+   28904200,
+   957
   ],
   [
-   "IT",
-   "INTI TELADAN SEKURITAS",
-   1832570000,
-   2193400,
-   864
+   "GA",
+   "BNC Sekuritas Indonesia",
+   4180946000,
+   42096700,
+   613
   ],
   [
    "TF",
    "Laba Sekuritas Indonesia",
-   1682551300,
-   4793400,
-   200
-  ],
-  [
-   "OK",
-   "NET SEKURITAS",
-   1463062500,
-   2062400,
-   171
+   3362622900,
+   9239000,
+   398
   ],
   [
    "RS",
    "Yulie Sekuritas Indonesia Tbk.",
-   1417698200,
-   3196400,
-   188
+   3101210500,
+   3642300,
+   277
+  ],
+  [
+   "RF",
+   "Buana Capital Sekuritas",
+   2784115700,
+   13867500,
+   330
+  ],
+  [
+   "MI",
+   "Victoria Sekuritas Indonesia",
+   2271463400,
+   8873000,
+   316
+  ],
+  [
+   "IC",
+   "Integrity Capital Sekuritas",
+   1813263000,
+   3804800,
+   184
+  ],
+  [
+   "IT",
+   "INTI TELADAN SEKURITAS",
+   1736634000,
+   1925600,
+   227
+  ],
+  [
+   "TS",
+   "Dwidana Sakti Sekuritas",
+   1472243000,
+   1638700,
+   151
   ],
   [
    "BS",
    "Equity Sekuritas Indonesia",
-   885664500,
-   2074400,
-   208
+   1377301500,
+   3976100,
+   143
   ],
   [
-   "BF",
-   "Inti Fikasa Sekuritas",
-   681670000,
-   3383000,
-   64
-  ],
-  [
-   "AF",
-   "Harita Kencana Sekuritas",
-   431409800,
-   1446100,
-   101
+   "OK",
+   "NET SEKURITAS",
+   1364212000,
+   673200,
+   110
   ],
   [
    "PF",
    "Danasakti Sekuritas Indonesia",
-   398154800,
-   1220700,
-   91
+   1077909500,
+   2383400,
+   97
   ],
   [
-   "FO",
-   "Forte Global Sekuritas",
-   305427500,
-   56500,
-   14
+   "BF",
+   "Inti Fikasa Sekuritas",
+   569152800,
+   2521800,
+   109
   ],
   [
-   "PP",
-   "Aldiracita Sekuritas Indonesia",
-   211000000,
-   100000,
-   1
+   "AF",
+   "Harita Kencana Sekuritas",
+   553540000,
+   1893000,
+   18
   ],
   [
    "YO",
    "Amantara Sekuritas Indonesia",
-   157420000,
-   1796600,
-   55
+   216415000,
+   1550000,
+   57
+  ],
+  [
+   "AH",
+   "Shinhan Sekuritas Indonesia",
+   195528000,
+   1686600,
+   50
   ],
   [
    "GI",
    "Webull Sekuritas Indonesia",
-   65415300,
-   200900,
-   43
+   71885100,
+   205800,
+   49
   ],
   [
    "DD",
    "Makindo Sekuritas",
-   32869000,
-   64200,
-   11
+   38661500,
+   75900,
+   14
+  ],
+  [
+   "AD",
+   "Sukadana Prima Sekuritas",
+   24441700,
+   247500,
+   17
+  ],
+  [
+   "FO",
+   "Forte Global Sekuritas",
+   6370000,
+   25000,
+   3
+  ],
+  [
+   "PP",
+   "Aldiracita Sekuritas Indonesia",
+   130000,
+   5000,
+   1
   ]
  ]
 }
