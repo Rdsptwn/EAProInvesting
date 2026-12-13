@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T14:08:52.429Z",
+  "updated": "2026-12-13T20:02:37.456Z",
   "source": "Yahoo Finance (riwayat dividen) + agenda makro rutin",
   "events": [
     {
@@ -10,24 +10,10 @@
       "dateLabel": "Ex-Date"
     },
     {
-      "ticker": "ANTM",
-      "action": "Kalender BUMN / MIND ID",
-      "kind": "rups",
-      "date": "2026-12-04",
-      "dateLabel": "Pantau"
-    },
-    {
-      "ticker": "UNVR",
-      "action": "Estimasi ex-date dividen (~Rp87)",
-      "kind": "dividen",
-      "date": "2026-12-14",
-      "dateLabel": "Estimasi"
-    },
-    {
       "ticker": "BBCA",
       "action": "Pantau keterbukaan BCA",
       "kind": "rups",
-      "date": "2026-12-23",
+      "date": "2026-12-26",
       "dateLabel": "Pantau IDX"
     },
     {
@@ -57,6 +43,13 @@
       "kind": "dividen",
       "date": "2027-01-05",
       "dateLabel": "Estimasi"
+    },
+    {
+      "ticker": "BBRI",
+      "action": "Pantau keterbukaan BRI",
+      "kind": "rups",
+      "date": "2027-01-07",
+      "dateLabel": "Pantau IDX"
     }
   ]
 }
