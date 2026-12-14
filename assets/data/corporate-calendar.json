@@ -1,14 +1,7 @@
 {
-  "updated": "2026-12-14T16:02:29.654Z",
+  "updated": "2026-12-14T17:02:31.971Z",
   "source": "Yahoo Finance (riwayat dividen) + agenda makro rutin",
   "events": [
-    {
-      "ticker": "BBCA",
-      "action": "Ex-Date dividen Rp35/saham",
-      "kind": "dividen",
-      "date": "2026-11-30",
-      "dateLabel": "Ex-Date"
-    },
     {
       "ticker": "UNVR",
       "action": "Ex-Date dividen Rp60/saham",
@@ -20,7 +13,7 @@
       "ticker": "BBCA",
       "action": "Pantau keterbukaan BCA",
       "kind": "rups",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "dateLabel": "Pantau IDX"
     },
     {
@@ -50,6 +43,13 @@
       "kind": "dividen",
       "date": "2027-01-05",
       "dateLabel": "Estimasi"
+    },
+    {
+      "ticker": "BBRI",
+      "action": "Pantau keterbukaan BRI",
+      "kind": "rups",
+      "date": "2027-01-08",
+      "dateLabel": "Pantau IDX"
     }
   ]
 }
