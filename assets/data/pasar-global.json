@@ -15,7 +15,7 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-12-16T17:03:34.000Z",
+  "builtAt": "2026-12-16T18:04:34.871Z",
   "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
@@ -591,7 +591,7 @@
    "country": "New Zealand",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 0.9,
+   "cagr": 0.8,
    "aum": "$110 M",
    "expense": 0.5,
    "risk": "Moderat",
@@ -705,7 +705,7 @@
    "country": "Mexico",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 4.4,
+   "cagr": 4.3,
    "aum": "$1.9 B",
    "expense": 0.5,
    "risk": "Tinggi",
@@ -800,7 +800,7 @@
    "country": "South Africa",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 1,
+   "cagr": 1.1,
    "aum": "$410 M",
    "expense": 0.74,
    "risk": "Tinggi",
@@ -969,7 +969,7 @@
    "country": "Greece",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 11.6,
+   "cagr": 11.7,
    "aum": "$310 M",
    "expense": 0.65,
    "risk": "Tinggi",
@@ -988,7 +988,7 @@
    "country": "Vietnam",
    "tier": "Frontier",
    "assetClass": "ETF",
-   "cagr": 2,
+   "cagr": 2.1,
    "aum": "$520 M",
    "expense": 0.66,
    "risk": "Sangat Tinggi",
@@ -1239,7 +1239,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.5,
+   "cagr": 8.6,
    "aum": "$60 B",
    "expense": 0.06,
    "risk": "Moderat",
@@ -1277,7 +1277,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 11.7,
+   "cagr": 11.6,
    "aum": "$65 B",
    "expense": 0.4,
    "risk": "Moderat",
@@ -1391,7 +1391,7 @@
    "country": "Europe",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.9,
+   "cagr": 5.8,
    "aum": "$2.5 B",
    "expense": 0.48,
    "risk": "Moderat",
@@ -1409,7 +1409,7 @@
    "ticker": "IEFA",
    "country": "Global",
    "assetClass": "ETF",
-   "cagr": 5.2,
+   "cagr": 5.1,
    "aum": "$105 B",
    "expense": 0.07,
    "risk": "Moderat",
@@ -1803,7 +1803,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 16.1,
+   "cagr": 16,
    "aum": "$6.2 B",
    "expense": 0.41,
    "risk": "Tinggi",
@@ -1879,7 +1879,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.5,
+   "cagr": 5.4,
    "aum": "$16 B",
    "expense": 0.09,
    "risk": "Rendah",
@@ -2364,7 +2364,7 @@
    "country": "Ireland",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 7,
+   "cagr": 7.1,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -2410,7 +2410,7 @@
    "desc": "Saham Qatar: perbankan dan energi.",
    "status": "etf-as",
    "cagrBasis": "stooq",
-   "dataAsOf": "2026-12-15",
+   "dataAsOf": "2026-12-16",
    "stooq": "qat.us",
    "cagrYears": 10
   },
@@ -2573,7 +2573,7 @@
    "country": "Emerging Markets",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 4.5,
+   "cagr": 4.6,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -2592,7 +2592,7 @@
    "country": "Emerging Markets",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": -1.6,
+   "cagr": -1.7,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -2630,7 +2630,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 11.8,
+   "cagr": 11.9,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -2896,7 +2896,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 16,
+   "cagr": 16.1,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -2972,7 +2972,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 13,
+   "cagr": 13.1,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -3846,7 +3846,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 18.6,
+   "cagr": 18.5,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3903,7 +3903,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 18.1,
+   "cagr": 18.2,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -6488,7 +6488,7 @@
     },
     {
      "year": 2026,
-     "return": 1.5
+     "return": 1.6
     }
    ]
   },
@@ -6540,7 +6540,7 @@
     },
     {
      "year": 2026,
-     "return": 2
+     "return": 2.1
     }
    ]
   },
@@ -6550,7 +6550,7 @@
    "ticker": "GLD",
    "name": "SPDR Gold Shares",
    "focus": "Emas",
-   "cagr10y": 11.7,
+   "cagr10y": 11.6,
    "basis": "pasar",
    "stooq": "gld.us",
    "yearly": [
@@ -6592,7 +6592,7 @@
     },
     {
      "year": 2026,
-     "return": -16.2
+     "return": -16.4
     }
    ]
   },
@@ -6644,7 +6644,7 @@
     },
     {
      "year": 2026,
-     "return": 1.6
+     "return": 1.7
     }
    ]
   },
@@ -6696,7 +6696,7 @@
     },
     {
      "year": 2026,
-     "return": 20.7
+     "return": 20.8
     }
    ]
   },
@@ -6748,7 +6748,7 @@
     },
     {
      "year": 2026,
-     "return": 22.4
+     "return": 22.5
     }
    ]
   },
@@ -7008,7 +7008,7 @@
     },
     {
      "year": 2026,
-     "return": -6
+     "return": -6.1
     }
    ]
   },
