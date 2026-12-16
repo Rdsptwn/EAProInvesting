@@ -1,14 +1,14 @@
 {
   "meta": {
     "source": "Yahoo Finance",
-    "built": "2026-12-16T13:01:27.595Z",
+    "built": "2026-12-16T14:01:25.940Z",
     "tz": "WIB",
     "tickerCount": 262
   },
   "ihsg": {
     "price": 5076.01,
-    "prevClose": 5170.5,
-    "changePct": -1.83,
+    "prevClose": 5120.5,
+    "changePct": -0.87,
     "high52": 9174.474,
     "low52": 4824.364,
     "support": 5075,
@@ -1056,7 +1056,7 @@
       "prevClose": 113,
       "changePct": -6.19,
       "high52": 270,
-      "low52": 107,
+      "low52": 106,
       "support": 106,
       "resistance": 131,
       "avg": 134,
