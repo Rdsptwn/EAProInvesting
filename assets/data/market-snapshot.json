@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Yahoo Finance",
-    "built": "2026-12-17T00:01:17.467Z",
+    "built": "2026-12-17T01:01:22.482Z",
     "tz": "WIB",
     "tickerCount": 262
   },
@@ -19,8 +19,8 @@
   },
   "usdIdr": {
     "price": 18345,
-    "prevClose": 18406.9,
-    "changePct": -0.34,
+    "prevClose": 18400.9,
+    "changePct": -0.3,
     "high52": 18446,
     "low52": 16512.8,
     "support": 18375,
