@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-18T04:02:19.499Z",
+  "updated": "2026-12-18T04:31:27.033Z",
   "source": "Yahoo Finance (riwayat dividen) + agenda makro rutin",
   "events": [
+    {
+      "ticker": "ADRO",
+      "action": "Ex-Date dividen Rp223,52/saham",
+      "kind": "dividen",
+      "date": "2026-12-09",
+      "dateLabel": "Ex-Date"
+    },
     {
       "ticker": "UNVR",
       "action": "Ex-Date dividen Rp60/saham",
