@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:00:05.885Z",
+  "updated": "2026-12-20T20:02:13.784Z",
   "source": "Yahoo Finance (riwayat dividen) + agenda makro rutin",
   "events": [
     {
@@ -31,18 +31,18 @@
       "dateLabel": "Estimasi"
     },
     {
-      "ticker": "BBCA",
-      "action": "Pantau keterbukaan BCA",
-      "kind": "rups",
-      "date": "2026-12-30",
-      "dateLabel": "Pantau IDX"
-    },
-    {
       "ticker": "BPS",
       "action": "Rilis inflasi bulanan (IHK)",
       "kind": "rups",
       "date": "2027-01-01",
       "dateLabel": "BPS"
+    },
+    {
+      "ticker": "BBCA",
+      "action": "Pantau keterbukaan BCA",
+      "kind": "rups",
+      "date": "2027-01-02",
+      "dateLabel": "Pantau IDX"
     },
     {
       "ticker": "BMRI",
@@ -55,7 +55,7 @@
       "ticker": "BBRI",
       "action": "Pantau keterbukaan BRI",
       "kind": "rups",
-      "date": "2027-01-11",
+      "date": "2027-01-14",
       "dateLabel": "Pantau IDX"
     }
   ]
