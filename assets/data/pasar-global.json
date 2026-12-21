@@ -15,7 +15,7 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-12-21T18:03:49.109Z",
+  "builtAt": "2026-12-21T19:03:51.470Z",
   "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
@@ -439,7 +439,7 @@
    "country": "France",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.3,
+   "cagr": 5.4,
    "aum": "$1.4 B",
    "expense": 0.5,
    "risk": "Moderat",
@@ -686,7 +686,7 @@
    "country": "Brazil",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": -1.1,
+   "cagr": -1,
    "aum": "$4.2 B",
    "expense": 0.58,
    "risk": "Sangat Tinggi",
@@ -838,7 +838,7 @@
    "country": "Chile",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": -0.7,
+   "cagr": -0.8,
    "aum": "$320 M",
    "expense": 0.58,
    "risk": "Tinggi",
@@ -932,7 +932,7 @@
    "country": "Philippines",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": -4.2,
+   "cagr": -4.1,
    "aum": "$110 M",
    "expense": 0.58,
    "risk": "Tinggi",
@@ -1315,7 +1315,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 6.5,
+   "cagr": 6.6,
    "aum": "$2.8 B",
    "expense": 0.4,
    "risk": "Tinggi",
@@ -1803,7 +1803,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 17,
+   "cagr": 16.9,
    "aum": "$6.2 B",
    "expense": 0.41,
    "risk": "Tinggi",
@@ -1879,7 +1879,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.3,
+   "cagr": 5.4,
    "aum": "$16 B",
    "expense": 0.09,
    "risk": "Rendah",
@@ -1993,7 +1993,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.6,
+   "cagr": 8.7,
    "aum": "$2.1 B",
    "expense": 0.75,
    "risk": "Sangat Tinggi",
@@ -2459,7 +2459,7 @@
    "country": "China",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": -1.2,
+   "cagr": -1.1,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -2839,7 +2839,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 7.9,
+   "cagr": 8,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3390,7 +3390,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.3,
+   "cagr": 8.2,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -3656,7 +3656,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.7,
+   "cagr": 8.8,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3694,7 +3694,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 2.1,
+   "cagr": 2.2,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -3922,7 +3922,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 10.9,
+   "cagr": 10.8,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -3941,7 +3941,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.6,
+   "cagr": 8.5,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -4492,7 +4492,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 3.8,
+   "cagr": 3.9,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -6384,7 +6384,7 @@
     },
     {
      "year": 2026,
-     "return": 28.1
+     "return": 27.9
     }
    ]
   },
@@ -6592,7 +6592,7 @@
     },
     {
      "year": 2026,
-     "return": -16.3
+     "return": -16.4
     }
    ]
   },
@@ -6748,7 +6748,7 @@
     },
     {
      "year": 2026,
-     "return": 30.3
+     "return": 30.6
     }
    ]
   },
@@ -6800,7 +6800,7 @@
     },
     {
      "year": 2026,
-     "return": 4.8
+     "return": 4.9
     }
    ]
   },
@@ -7008,7 +7008,7 @@
     },
     {
      "year": 2026,
-     "return": -6.6
+     "return": -6.5
     }
    ]
   },
