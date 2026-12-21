@@ -15,7 +15,7 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-12-21T17:03:59.839Z",
+  "builtAt": "2026-12-21T18:03:49.109Z",
   "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
@@ -401,7 +401,7 @@
    "country": "UK",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 3.9,
+   "cagr": 4,
    "aum": "$3.2 B",
    "expense": 0.5,
    "risk": "Moderat",
@@ -591,7 +591,7 @@
    "country": "New Zealand",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 1.1,
+   "cagr": 1.2,
    "aum": "$110 M",
    "expense": 0.5,
    "risk": "Moderat",
@@ -762,7 +762,7 @@
    "country": "Taiwan",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 10.2,
+   "cagr": 10.3,
    "aum": "$5.1 B",
    "expense": 0.59,
    "risk": "Tinggi",
@@ -1220,7 +1220,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.9,
+   "cagr": 9,
    "aum": "$110 B",
    "expense": 0.04,
    "risk": "Moderat",
@@ -1277,7 +1277,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 11.7,
+   "cagr": 11.6,
    "aum": "$65 B",
    "expense": 0.4,
    "risk": "Moderat",
@@ -1353,7 +1353,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 1.5,
+   "cagr": 1.6,
    "aum": "$33 B",
    "expense": 0.35,
    "risk": "Moderat",
@@ -1505,7 +1505,7 @@
    "country": "India",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 7.9,
+   "cagr": 8,
    "aum": "$3.5 B",
    "expense": 0.85,
    "risk": "Tinggi",
@@ -1803,7 +1803,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 16.9,
+   "cagr": 17,
    "aum": "$6.2 B",
    "expense": 0.41,
    "risk": "Tinggi",
@@ -1898,7 +1898,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 10.2,
+   "cagr": 10.3,
    "aum": "$18 B",
    "expense": 0.09,
    "risk": "Moderat",
@@ -2031,7 +2031,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 16.3,
+   "cagr": 16.4,
    "aum": "$650 M",
    "expense": 0.47,
    "risk": "Tinggi",
@@ -2535,7 +2535,7 @@
    "country": "Latin America",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 0.6,
+   "cagr": 0.7,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -2630,7 +2630,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 12.4,
+   "cagr": 12.5,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -2820,7 +2820,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 6.1,
+   "cagr": 6.2,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -2934,7 +2934,7 @@
    "country": "Developed Markets",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 6.1,
+   "cagr": 6.2,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -2953,7 +2953,7 @@
    "country": "Emerging Markets",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 4.1,
+   "cagr": 4.2,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -2991,7 +2991,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 11.9,
+   "cagr": 12,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3048,7 +3048,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.9,
+   "cagr": 6,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3143,7 +3143,7 @@
    "country": "Developed Markets",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 10.3,
+   "cagr": 10.4,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3162,7 +3162,7 @@
    "country": "Developed Markets",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.4,
+   "cagr": 5.5,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3238,7 +3238,7 @@
    "country": "Europe",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.6,
+   "cagr": 5.7,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3257,7 +3257,7 @@
    "country": "Developed Asia-Pacific",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.5,
+   "cagr": 5.6,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3333,7 +3333,7 @@
    "country": "Emerging Markets",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 5.3,
+   "cagr": 5.4,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3352,7 +3352,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 21.6,
+   "cagr": 21.7,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3390,7 +3390,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.2,
+   "cagr": 8.3,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -3542,7 +3542,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 1.4,
+   "cagr": 1.5,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -3675,7 +3675,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 10.9,
+   "cagr": 11,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3694,7 +3694,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 2.2,
+   "cagr": 2.1,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -3846,7 +3846,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 19.5,
+   "cagr": 19.6,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3903,7 +3903,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 19.2,
+   "cagr": 19.3,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -4264,7 +4264,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": -3.4,
+   "cagr": -3.3,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -4435,7 +4435,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 11.9,
+   "cagr": 11.8,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -6384,7 +6384,7 @@
     },
     {
      "year": 2026,
-     "return": 28
+     "return": 28.1
     }
    ]
   },
@@ -6436,7 +6436,7 @@
     },
     {
      "year": 2026,
-     "return": 9.9
+     "return": 10
     }
    ]
   },
@@ -6488,7 +6488,7 @@
     },
     {
      "year": 2026,
-     "return": 7
+     "return": 7.1
     }
    ]
   },
@@ -6540,7 +6540,7 @@
     },
     {
      "year": 2026,
-     "return": 7.7
+     "return": 7.8
     }
    ]
   },
@@ -6550,7 +6550,7 @@
    "ticker": "GLD",
    "name": "SPDR Gold Shares",
    "focus": "Emas",
-   "cagr10y": 11.7,
+   "cagr10y": 11.6,
    "basis": "pasar",
    "stooq": "gld.us",
    "yearly": [
@@ -6592,7 +6592,7 @@
     },
     {
      "year": 2026,
-     "return": -16.2
+     "return": -16.3
     }
    ]
   },
@@ -6644,7 +6644,7 @@
     },
     {
      "year": 2026,
-     "return": 5.5
+     "return": 5.7
     }
    ]
   },
@@ -6696,7 +6696,7 @@
     },
     {
      "year": 2026,
-     "return": 24.3
+     "return": 24.5
     }
    ]
   },
@@ -6800,7 +6800,7 @@
     },
     {
      "year": 2026,
-     "return": 4.6
+     "return": 4.8
     }
    ]
   },
@@ -6852,7 +6852,7 @@
     },
     {
      "year": 2026,
-     "return": -1.9
+     "return": -1.8
     }
    ]
   },
@@ -6862,7 +6862,7 @@
    "ticker": "VNQ",
    "name": "Vanguard Real Estate ETF",
    "focus": "Properti / REIT AS",
-   "cagr10y": 1.4,
+   "cagr10y": 1.5,
    "basis": "pasar",
    "stooq": "vnq.us",
    "yearly": [
@@ -6904,7 +6904,7 @@
     },
     {
      "year": 2026,
-     "return": 7.6
+     "return": 8
     }
    ]
   },
@@ -7060,7 +7060,7 @@
     },
     {
      "year": 2026,
-     "return": -4.6
+     "return": -4.5
     }
    ]
   },
@@ -7112,7 +7112,7 @@
     },
     {
      "year": 2026,
-     "return": -8.3
+     "return": -8.2
     }
    ]
   },
