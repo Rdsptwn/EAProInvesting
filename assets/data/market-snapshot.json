@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Yahoo Finance",
-    "built": "2026-12-24T00:01:33.259Z",
+    "built": "2026-12-24T01:01:38.080Z",
     "tz": "WIB",
     "tickerCount": 263
   },
   "ihsg": {
     "price": 5189.2,
-    "prevClose": 5191.5,
-    "changePct": -0.04,
+    "prevClose": 5191.83,
+    "changePct": -0.05,
     "high52": 9174.474,
     "low52": 4824.364,
     "support": 5050,
     "resistance": 5475,
-    "avg": 5275,
+    "avg": 5250,
     "currency": "IDR",
     "name": "IDX COMPOSITE"
   },
@@ -1968,7 +1968,7 @@
       "prevClose": 206,
       "changePct": 0.97,
       "high52": 680,
-      "low52": 193,
+      "low52": 192,
       "support": 206,
       "resistance": 244,
       "avg": 234,
