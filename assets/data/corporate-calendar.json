@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:19:12.148Z",
+  "updated": "2026-12-27T20:02:24.878Z",
   "source": "Yahoo Finance (riwayat dividen) + agenda makro rutin",
   "events": [
     {
@@ -41,14 +41,14 @@
       "ticker": "BBCA",
       "action": "Pantau keterbukaan BCA",
       "kind": "rups",
-      "date": "2027-01-06",
+      "date": "2027-01-09",
       "dateLabel": "Pantau IDX"
     },
     {
       "ticker": "BBRI",
       "action": "Pantau keterbukaan BRI",
       "kind": "rups",
-      "date": "2027-01-18",
+      "date": "2027-01-21",
       "dateLabel": "Pantau IDX"
     }
   ]
