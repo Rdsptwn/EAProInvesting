@@ -15,7 +15,7 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-12-28T21:03:45.337Z",
+  "builtAt": "2026-12-28T22:04:32.777Z",
   "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
@@ -838,7 +838,7 @@
    "country": "Chile",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": -0.9,
+   "cagr": -0.8,
    "aum": "$320 M",
    "expense": 0.58,
    "risk": "Tinggi",
@@ -2307,7 +2307,7 @@
    "country": "Norway",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 6.4,
+   "cagr": 6.5,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -2421,7 +2421,7 @@
    "country": "Kuwait",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 4.9,
+   "cagr": 5,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -2573,7 +2573,7 @@
    "country": "Emerging Markets",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 4.4,
+   "cagr": 4.3,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3599,7 +3599,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 10.1,
+   "cagr": 10,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -6748,7 +6748,7 @@
     },
     {
      "year": 2026,
-     "return": 34.2
+     "return": 34.1
     }
    ]
   },
@@ -7164,7 +7164,7 @@
     },
     {
      "year": 2026,
-     "return": -46
+     "return": -45.9
     }
    ]
   },
