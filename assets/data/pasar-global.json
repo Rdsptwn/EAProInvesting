@@ -15,7 +15,7 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-12-30T17:04:40.794Z",
+  "builtAt": "2026-12-30T18:04:10.569Z",
   "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
@@ -230,7 +230,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 18.8,
+   "cagr": 18.7,
    "aum": "$280 B",
    "expense": 0.2,
    "risk": "Tinggi",
@@ -249,7 +249,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9.7,
+   "cagr": 9.6,
    "aum": "$32 B",
    "expense": 0.16,
    "risk": "Moderat",
@@ -1043,7 +1043,7 @@
    "country": "Argentina",
    "tier": "Standalone",
    "assetClass": "ETF",
-   "cagr": 11.8,
+   "cagr": 11.9,
    "aum": "$120 M",
    "expense": 0.59,
    "risk": "Ekstrem",
@@ -1239,7 +1239,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9.1,
+   "cagr": 9,
    "aum": "$60 B",
    "expense": 0.06,
    "risk": "Moderat",
@@ -1936,7 +1936,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 7.1,
+   "cagr": 7,
    "aum": "$6.5 B",
    "expense": 0.09,
    "risk": "Moderat",
@@ -1974,7 +1974,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 10.7,
+   "cagr": 10.6,
    "aum": "$18 B",
    "expense": 0.09,
    "risk": "Tinggi",
@@ -2630,7 +2630,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 12.5,
+   "cagr": 12.4,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -2782,7 +2782,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.6,
+   "cagr": 5.5,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3352,7 +3352,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 21.5,
+   "cagr": 21.4,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3618,7 +3618,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9.3,
+   "cagr": 9.4,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3694,7 +3694,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 1.8,
+   "cagr": 1.7,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -3846,7 +3846,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 20.3,
+   "cagr": 20.2,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3922,7 +3922,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 10.1,
+   "cagr": 10.2,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -4169,7 +4169,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": -0.8,
+   "cagr": -0.9,
    "aum": null,
    "expense": null,
    "risk": "Rendah",
@@ -4454,7 +4454,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 3.6,
+   "cagr": 3.7,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -6384,7 +6384,7 @@
     },
     {
      "year": 2026,
-     "return": 21.8
+     "return": 21.5
     }
    ]
   },
@@ -6394,7 +6394,7 @@
    "ticker": "QQQ",
    "name": "Invesco QQQ Trust",
    "focus": "Saham AS — Teknologi",
-   "cagr10y": 18.8,
+   "cagr10y": 18.7,
    "basis": "pasar",
    "stooq": "qqq.us",
    "yearly": [
@@ -6436,7 +6436,7 @@
     },
     {
      "year": 2026,
-     "return": 9.2
+     "return": 9
     }
    ]
   },
@@ -6488,7 +6488,7 @@
     },
     {
      "year": 2026,
-     "return": 7.3
+     "return": 7.1
     }
    ]
   },
@@ -6540,7 +6540,7 @@
     },
     {
      "year": 2026,
-     "return": 7.5
+     "return": 7.3
     }
    ]
   },
@@ -6644,7 +6644,7 @@
     },
     {
      "year": 2026,
-     "return": 5.8
+     "return": 5.7
     }
    ]
   },
@@ -6654,7 +6654,7 @@
    "ticker": "SCHD",
    "name": "Schwab US Dividend Equity",
    "focus": "Dividen AS",
-   "cagr10y": 9.1,
+   "cagr10y": 9,
    "basis": "pasar",
    "stooq": "schd.us",
    "yearly": [
@@ -6696,7 +6696,7 @@
     },
     {
      "year": 2026,
-     "return": 26.9
+     "return": 26.8
     }
    ]
   },
@@ -6956,7 +6956,7 @@
     },
     {
      "year": 2026,
-     "return": -5.5
+     "return": -5.6
     }
    ]
   },
@@ -7008,7 +7008,7 @@
     },
     {
      "year": 2026,
-     "return": -6.7
+     "return": -6.8
     }
    ]
   },
@@ -7060,7 +7060,7 @@
     },
     {
      "year": 2026,
-     "return": -4.6
+     "return": -4.7
     }
    ]
   },
@@ -7112,7 +7112,7 @@
     },
     {
      "year": 2026,
-     "return": -9
+     "return": -9.1
     }
    ]
   },
@@ -7164,7 +7164,7 @@
     },
     {
      "year": 2026,
-     "return": -45.9
+     "return": -46
     }
    ]
   },
