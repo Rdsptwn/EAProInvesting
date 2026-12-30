@@ -15,7 +15,7 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-12-30T19:03:50.588Z",
+  "builtAt": "2026-12-30T20:04:17.280Z",
   "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
@@ -325,7 +325,7 @@
    "country": "Canada",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.2,
+   "cagr": 8.1,
    "aum": "$3.5 B",
    "expense": 0.5,
    "risk": "Moderat",
@@ -553,7 +553,7 @@
    "country": "Italy",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.6,
+   "cagr": 8.5,
    "aum": "$510 M",
    "expense": 0.5,
    "risk": "Moderat-Tinggi",
@@ -875,7 +875,7 @@
    "country": "Peru",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 8.1,
+   "cagr": 8.2,
    "aum": "$110 M",
    "expense": 0.58,
    "risk": "Tinggi",
@@ -932,7 +932,7 @@
    "country": "Philippines",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": -3.8,
+   "cagr": -3.9,
    "aum": "$110 M",
    "expense": 0.58,
    "risk": "Tinggi",
@@ -1043,7 +1043,7 @@
    "country": "Argentina",
    "tier": "Standalone",
    "assetClass": "ETF",
-   "cagr": 11.8,
+   "cagr": 11.9,
    "aum": "$120 M",
    "expense": 0.59,
    "risk": "Ekstrem",
@@ -1201,7 +1201,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 15.9,
+   "cagr": 15.8,
    "aum": "$120 B",
    "expense": 0.04,
    "risk": "Tinggi",
@@ -1613,7 +1613,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9.5,
+   "cagr": 9.4,
    "aum": "$60 B",
    "expense": 0.2,
    "risk": "Moderat-Tinggi",
@@ -1784,7 +1784,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 28.2,
+   "cagr": 28.1,
    "aum": "$18 B",
    "expense": 0.35,
    "risk": "Sangat Tinggi",
@@ -1803,7 +1803,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 17,
+   "cagr": 16.9,
    "aum": "$6.2 B",
    "expense": 0.41,
    "risk": "Tinggi",
@@ -2031,7 +2031,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 17.5,
+   "cagr": 17.4,
    "aum": "$650 M",
    "expense": 0.47,
    "risk": "Tinggi",
@@ -2611,7 +2611,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 12.5,
+   "cagr": 12.4,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -2668,7 +2668,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 6.7,
+   "cagr": 6.6,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -2706,7 +2706,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9.3,
+   "cagr": 9.2,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -2801,7 +2801,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 6.3,
+   "cagr": 6.2,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -2877,7 +2877,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 12.4,
+   "cagr": 12.3,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -2915,7 +2915,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 7.7,
+   "cagr": 7.6,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3067,7 +3067,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9.8,
+   "cagr": 9.7,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3105,7 +3105,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9.3,
+   "cagr": 9.2,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3162,7 +3162,7 @@
    "country": "Developed Markets",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.6,
+   "cagr": 5.5,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3181,7 +3181,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.4,
+   "cagr": 5.3,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3257,7 +3257,7 @@
    "country": "Developed Asia-Pacific",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.6,
+   "cagr": 5.5,
    "aum": null,
    "expense": null,
    "risk": "Moderat",
@@ -3333,7 +3333,7 @@
    "country": "Emerging Markets",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 5.1,
+   "cagr": 5,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3580,7 +3580,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 25.8,
+   "cagr": 25.7,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3618,7 +3618,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9.4,
+   "cagr": 9.3,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3656,7 +3656,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.6,
+   "cagr": 8.5,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3694,7 +3694,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 1.8,
+   "cagr": 1.7,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -3751,7 +3751,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 11.3,
+   "cagr": 11.2,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3770,7 +3770,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 13.5,
+   "cagr": 13.4,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3808,7 +3808,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 11.1,
+   "cagr": 11,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3846,7 +3846,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 20.2,
+   "cagr": 20.1,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3884,7 +3884,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 17.5,
+   "cagr": 17.4,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -3903,7 +3903,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 19.1,
+   "cagr": 19,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -3922,7 +3922,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 10.1,
+   "cagr": 10,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -4169,7 +4169,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": -0.9,
+   "cagr": -0.8,
    "aum": null,
    "expense": null,
    "risk": "Rendah",
@@ -4378,7 +4378,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 9.2,
+   "cagr": 9.1,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -4397,7 +4397,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 11.5,
+   "cagr": 11.4,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -4492,7 +4492,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 3.3,
+   "cagr": 3.2,
    "aum": null,
    "expense": null,
    "risk": "Sangat Tinggi",
@@ -6342,7 +6342,7 @@
    "ticker": "SMH",
    "name": "VanEck Semiconductor ETF",
    "focus": "Semikonduktor Global",
-   "cagr10y": 28.2,
+   "cagr10y": 28.1,
    "basis": "pasar",
    "stooq": "smh.us",
    "yearly": [
@@ -6384,7 +6384,7 @@
     },
     {
      "year": 2026,
-     "return": 21.3
+     "return": 21
     }
    ]
   },
@@ -6436,7 +6436,7 @@
     },
     {
      "year": 2026,
-     "return": 8.7
+     "return": 8.6
     }
    ]
   },
@@ -6488,7 +6488,7 @@
     },
     {
      "year": 2026,
-     "return": 6.9
+     "return": 6.8
     }
    ]
   },
@@ -6540,7 +6540,7 @@
     },
     {
      "year": 2026,
-     "return": 7.1
+     "return": 7
     }
    ]
   },
@@ -6592,7 +6592,7 @@
     },
     {
      "year": 2026,
-     "return": -18.6
+     "return": -18.7
     }
    ]
   },
@@ -6602,7 +6602,7 @@
    "ticker": "VT",
    "name": "Vanguard Total World Stock",
    "focus": "Saham Dunia",
-   "cagr10y": 9.3,
+   "cagr10y": 9.2,
    "basis": "pasar",
    "stooq": "vt.us",
    "yearly": [
@@ -6644,7 +6644,7 @@
     },
     {
      "year": 2026,
-     "return": 5.6
+     "return": 5.4
     }
    ]
   },
@@ -6696,7 +6696,7 @@
     },
     {
      "year": 2026,
-     "return": 26.6
+     "return": 26.5
     }
    ]
   },
@@ -6748,7 +6748,7 @@
     },
     {
      "year": 2026,
-     "return": 34.7
+     "return": 34.6
     }
    ]
   },
@@ -6800,7 +6800,7 @@
     },
     {
      "year": 2026,
-     "return": 3.1
+     "return": 2.9
     }
    ]
   },
@@ -6852,7 +6852,7 @@
     },
     {
      "year": 2026,
-     "return": -3.3
+     "return": -3.4
     }
    ]
   },
@@ -6904,7 +6904,7 @@
     },
     {
      "year": 2026,
-     "return": 8.9
+     "return": 8.8
     }
    ]
   },
@@ -7008,7 +7008,7 @@
     },
     {
      "year": 2026,
-     "return": -6.8
+     "return": -6.7
     }
    ]
   },
@@ -7060,7 +7060,7 @@
     },
     {
      "year": 2026,
-     "return": -4.7
+     "return": -4.6
     }
    ]
   },
