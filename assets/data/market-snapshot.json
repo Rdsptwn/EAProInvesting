@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Yahoo Finance",
-    "built": "2026-12-30T05:29:34.387Z",
+    "built": "2026-12-30T06:01:27.091Z",
     "tz": "WIB",
     "tickerCount": 263
   },
@@ -18,13 +18,13 @@
     "name": "IDX COMPOSITE"
   },
   "usdIdr": {
-    "price": 18485,
+    "price": 18490,
     "prevClose": 18460.9,
-    "changePct": 0.13,
-    "high52": 18485,
+    "changePct": 0.16,
+    "high52": 18490,
     "low52": 16512.8,
     "support": 18400,
-    "resistance": 18475,
+    "resistance": 18500,
     "avg": 18450,
     "currency": "IDR",
     "name": "USD/IDR"
