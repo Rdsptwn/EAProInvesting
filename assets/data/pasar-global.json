@@ -15,7 +15,7 @@
    "SWRV → SCHA (Schwab U.S. Small-Cap ETF)"
   ],
   "yearlyNote": "Return per tahun kalender. ETF: dari harga penutupan, tahun berjalan = YTD. Reksa dana & obligasi: estimasi referensi, bukan angka resmi produk; cek factsheet/prospektus.",
-  "builtAt": "2026-12-31T21:03:40.500Z",
+  "builtAt": "2026-12-31T22:03:57.733Z",
   "stooqUpdated": 203,
   "indonesia2026": {
    "asOf": "2026-11-04",
@@ -439,7 +439,7 @@
    "country": "France",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 5.4,
+   "cagr": 5.3,
    "aum": "$1.4 B",
    "expense": 0.5,
    "risk": "Moderat",
@@ -496,7 +496,7 @@
    "country": "Israel",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.9,
+   "cagr": 9,
    "aum": "$110 M",
    "expense": 0.55,
    "risk": "Moderat-Tinggi",
@@ -534,7 +534,7 @@
    "country": "Spain",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 7.5,
+   "cagr": 7.4,
    "aum": "$380 M",
    "expense": 0.5,
    "risk": "Moderat",
@@ -610,7 +610,7 @@
    "country": "Austria",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 8.4,
+   "cagr": 8.5,
    "aum": "$95 M",
    "expense": 0.5,
    "risk": "Moderat",
@@ -1043,7 +1043,7 @@
    "country": "Argentina",
    "tier": "Standalone",
    "assetClass": "ETF",
-   "cagr": 11.8,
+   "cagr": 11.9,
    "aum": "$120 M",
    "expense": 0.59,
    "risk": "Ekstrem",
@@ -1936,7 +1936,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 7,
+   "cagr": 6.9,
    "aum": "$6.5 B",
    "expense": 0.09,
    "risk": "Moderat",
@@ -2031,7 +2031,7 @@
    "country": "Global",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": 17.3,
+   "cagr": 17.4,
    "aum": "$650 M",
    "expense": 0.47,
    "risk": "Tinggi",
@@ -2421,7 +2421,7 @@
    "country": "Kuwait",
    "tier": "Emerging",
    "assetClass": "ETF",
-   "cagr": 5.3,
+   "cagr": 5.2,
    "aum": null,
    "expense": null,
    "risk": "Moderat-Tinggi",
@@ -2516,7 +2516,7 @@
    "country": "Africa",
    "tier": "Frontier",
    "assetClass": "ETF",
-   "cagr": 1.4,
+   "cagr": 1.5,
    "aum": null,
    "expense": null,
    "risk": "Tinggi",
@@ -4340,7 +4340,7 @@
    "country": "USA",
    "tier": "Developed",
    "assetClass": "ETF",
-   "cagr": -1.6,
+   "cagr": -1.5,
    "aum": null,
    "expense": null,
    "risk": "Rendah",
@@ -6644,7 +6644,7 @@
     },
     {
      "year": 2026,
-     "return": 4.9
+     "return": 5
     }
    ]
   },
@@ -6696,7 +6696,7 @@
     },
     {
      "year": 2026,
-     "return": 25.9
+     "return": 25.8
     }
    ]
   },
@@ -6748,7 +6748,7 @@
     },
     {
      "year": 2026,
-     "return": 35.2
+     "return": 35.1
     }
    ]
   },
@@ -6852,7 +6852,7 @@
     },
     {
      "year": 2026,
-     "return": -3.2
+     "return": -3.1
     }
    ]
   },
@@ -6956,7 +6956,7 @@
     },
     {
      "year": 2026,
-     "return": -6.2
+     "return": -6.3
     }
    ]
   },
@@ -7060,7 +7060,7 @@
     },
     {
      "year": 2026,
-     "return": -5.5
+     "return": -5.4
     }
    ]
   },
@@ -7164,7 +7164,7 @@
     },
     {
      "year": 2026,
-     "return": -46.3
+     "return": -46.2
     }
    ]
   },
