@@ -2,7 +2,8 @@
   "meta": {
     "source": "Yahoo Finance — tahunan + kuartal 2026 terbaru + metrik turunan",
     "unit": "triliun IDR (kolom terakhir = kuartal 2026 terbaru; ROE/ROA kuartal annualized)",
-    "built": "2026-12-31T18:55:28.948Z"
+    "built": "2026-12-31T18:55:28.948Z",
+    "cf": "Arus kas dan dividend yield emiten BEI dicoba dari Yahoo (2027-01-02); yang tidak tersedia tetap 0."
   },
   "tickers": {
     "BBCA": {
